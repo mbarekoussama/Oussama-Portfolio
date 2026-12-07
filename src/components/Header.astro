@@ -107,6 +107,16 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
           </li>
         )
       }
+      <li class="w-full md:w-auto">
+        <a
+          href="#profile-details"
+          class="nav-link text-gray-700 hover:text-blue-600 transition-colors font-medium block px-4 py-3 md:px-3 md:py-2 rounded-md md:rounded-lg relative"
+          data-section="profile-details"
+        >
+          More
+          <span class="nav-indicator absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-600 to-blue-800 transition-all duration-300" />
+        </a>
+      </li>
       {
         siteConfig.cvUrl && (
           <li class="w-full md:w-auto md:ml-2">
@@ -167,7 +177,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
   function updateActiveLink() {
     const scrollPosition = window.scrollY + 100;
     const sections = document.querySelectorAll(
-      "[id='about'], [id='projects'], [id='experience'], [id='education']",
+      "[id='about'], [id='projects'], [id='experience'], [id='education'], [id='profile-details']",
     );
 
     navLinks?.forEach((link) => {

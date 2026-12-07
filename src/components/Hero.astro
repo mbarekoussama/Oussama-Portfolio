@@ -151,6 +151,7 @@ import { siteConfig } from "../config";
         <!-- Texte avec animation typewriter -->
         <div
           id="typewriter"
+          data-text={siteConfig.tagline}
           class="mt-4 sm:mt-6 md:mt-8 text-pretty text-base sm:text-lg md:text-xl/8 font-medium text-gray-600 min-h-[1.5em] md:min-h-[2em] animate-fade-in animation-delay-400"
         >
           <span id="typewriter-text"></span><span
@@ -359,7 +360,7 @@ import { siteConfig } from "../config";
   // Typewriter animation effect
   const typewriterText = document.getElementById("typewriter-text");
   const typewriterCursor = document.getElementById("typewriter-cursor");
-  const fullText = "Computer Science Student | AI / WEB /Mobile Developer";
+  const fullText = typewriterText?.parentElement?.getAttribute("data-text") ?? "";
   let currentIndex = 0;
 
   function typeWriter() {

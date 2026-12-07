@@ -1,0 +1,44 @@
+---
+import { siteConfig } from "../config";
+
+const detailGroups = [
+  { title: "Certifications", items: siteConfig.certifications },
+  { title: "Clubs & Associations", items: siteConfig.clubs },
+  { title: "Languages", items: siteConfig.languages },
+];
+---
+
+<section id="profile-details" class="p-8 sm:p-12 md:p-16 lg:p-24">
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start">
+    <div class="lg:col-span-4">
+      <h2 class="text-3xl sm:text-4xl md:text-5xl xl:text-7xl font-bold text-gray-900">
+        More About Me
+      </h2>
+      <div
+        class="w-[75px] h-[5px] mt-2 rounded-full"
+        style={`background-color: ${siteConfig.accentColor}`}
+      />
+    </div>
+
+    <div class="lg:col-span-8 grid grid-cols-1 gap-6">
+      {detailGroups.map((group) => (
+        <div class="p-6 bg-gray-50 rounded-lg border border-gray-100">
+          <h3 class="text-lg sm:text-xl font-bold text-gray-900 mb-4">
+            {group.title}
+          </h3>
+          <ul class="space-y-2 border-t pt-4">
+            {group.items.map((item) => (
+              <li class="flex items-start gap-3 text-sm sm:text-base text-gray-600">
+                <span
+                  class="mt-2 inline-block w-1.5 h-1.5 rounded-full shrink-0"
+                  style={`background-color: ${siteConfig.accentColor}`}
+                />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

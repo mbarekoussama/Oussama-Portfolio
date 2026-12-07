@@ -1,0 +1,1715 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.7
+2 info using node@v22.22.2
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\portfolio\p\Oussama-Portfolio\.npmrc
+5 silly config load:file:C:\Users\mbare\.npmrc
+6 silly config load:file:C:\Users\mbare\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm ci
+8 verbose argv "ci" "--cache" ".npm-cache" "--no-audit" "--no-fund"
+9 verbose logfile logs-max:10 dir:D:\portfolio\p\Oussama-Portfolio\.npm-cache\_logs\2026-12-07T18_06_46_272Z-
+10 verbose logfile D:\portfolio\p\Oussama-Portfolio\.npm-cache\_logs\2026-12-07T18_06_46_272Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly reify moves {}
+15 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@tailwindcss\oxide-wasm32-wasi
+16 silly reify mark deleted [
+16 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@tailwindcss\\oxide-wasm32-wasi'
+16 silly reify ]
+17 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\lightningcss-win32-arm64-msvc
+18 silly reify mark deleted [
+18 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\lightningcss-win32-arm64-msvc'
+18 silly reify ]
+19 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\lightningcss-linux-x64-musl
+20 silly reify mark deleted [
+20 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\lightningcss-linux-x64-musl'
+20 silly reify ]
+21 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\lightningcss-linux-x64-gnu
+22 silly reify mark deleted [
+22 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\lightningcss-linux-x64-gnu'
+22 silly reify ]
+23 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\lightningcss-linux-arm64-musl
+24 silly reify mark deleted [
+24 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\lightningcss-linux-arm64-musl'
+24 silly reify ]
+25 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\lightningcss-linux-arm64-gnu
+26 silly reify mark deleted [
+26 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\lightningcss-linux-arm64-gnu'
+26 silly reify ]
+27 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\lightningcss-linux-arm-gnueabihf
+28 silly reify mark deleted [
+28 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\lightningcss-linux-arm-gnueabihf'
+28 silly reify ]
+29 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\lightningcss-freebsd-x64
+30 silly reify mark deleted [
+30 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\lightningcss-freebsd-x64'
+30 silly reify ]
+31 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\lightningcss-darwin-x64
+32 silly reify mark deleted [
+32 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\lightningcss-darwin-x64'
+32 silly reify ]
+33 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\lightningcss-darwin-arm64
+34 silly reify mark deleted [
+34 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\lightningcss-darwin-arm64'
+34 silly reify ]
+35 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\fsevents
+36 silly reify mark deleted [ 'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\fsevents' ]
+37 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@tailwindcss\oxide-win32-arm64-msvc
+38 silly reify mark deleted [
+38 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@tailwindcss\\oxide-win32-arm64-msvc'
+38 silly reify ]
+39 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@tailwindcss\oxide-linux-x64-musl
+40 silly reify mark deleted [
+40 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@tailwindcss\\oxide-linux-x64-musl'
+40 silly reify ]
+41 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@tailwindcss\oxide-linux-x64-gnu
+42 silly reify mark deleted [
+42 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@tailwindcss\\oxide-linux-x64-gnu'
+42 silly reify ]
+43 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@tailwindcss\oxide-linux-arm64-musl
+44 silly reify mark deleted [
+44 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@tailwindcss\\oxide-linux-arm64-musl'
+44 silly reify ]
+45 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@tailwindcss\oxide-linux-arm64-gnu
+46 silly reify mark deleted [
+46 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@tailwindcss\\oxide-linux-arm64-gnu'
+46 silly reify ]
+47 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@tailwindcss\oxide-linux-arm-gnueabihf
+48 silly reify mark deleted [
+48 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@tailwindcss\\oxide-linux-arm-gnueabihf'
+48 silly reify ]
+49 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@tailwindcss\oxide-freebsd-x64
+50 silly reify mark deleted [
+50 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@tailwindcss\\oxide-freebsd-x64'
+50 silly reify ]
+51 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@tailwindcss\oxide-darwin-x64
+52 silly reify mark deleted [
+52 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@tailwindcss\\oxide-darwin-x64'
+52 silly reify ]
+53 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@tailwindcss\oxide-darwin-arm64
+54 silly reify mark deleted [
+54 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@tailwindcss\\oxide-darwin-arm64'
+54 silly reify ]
+55 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@tailwindcss\oxide-android-arm64
+56 silly reify mark deleted [
+56 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@tailwindcss\\oxide-android-arm64'
+56 silly reify ]
+57 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@rollup\rollup-win32-ia32-msvc
+58 silly reify mark deleted [
+58 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@rollup\\rollup-win32-ia32-msvc'
+58 silly reify ]
+59 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@rollup\rollup-win32-arm64-msvc
+60 silly reify mark deleted [
+60 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@rollup\\rollup-win32-arm64-msvc'
+60 silly reify ]
+61 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@rollup\rollup-linux-x64-musl
+62 silly reify mark deleted [
+62 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@rollup\\rollup-linux-x64-musl'
+62 silly reify ]
+63 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@rollup\rollup-linux-x64-gnu
+64 silly reify mark deleted [
+64 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@rollup\\rollup-linux-x64-gnu'
+64 silly reify ]
+65 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@rollup\rollup-linux-s390x-gnu
+66 silly reify mark deleted [
+66 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@rollup\\rollup-linux-s390x-gnu'
+66 silly reify ]
+67 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@rollup\rollup-linux-riscv64-musl
+68 silly reify mark deleted [
+68 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@rollup\\rollup-linux-riscv64-musl'
+68 silly reify ]
+69 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@rollup\rollup-linux-riscv64-gnu
+70 silly reify mark deleted [
+70 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@rollup\\rollup-linux-riscv64-gnu'
+70 silly reify ]
+71 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@rollup\rollup-linux-powerpc64le-gnu
+72 silly reify mark deleted [
+72 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@rollup\\rollup-linux-powerpc64le-gnu'
+72 silly reify ]
+73 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@rollup\rollup-linux-loongarch64-gnu
+74 silly reify mark deleted [
+74 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@rollup\\rollup-linux-loongarch64-gnu'
+74 silly reify ]
+75 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@rollup\rollup-linux-arm64-musl
+76 silly reify mark deleted [
+76 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@rollup\\rollup-linux-arm64-musl'
+76 silly reify ]
+77 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@rollup\rollup-linux-arm64-gnu
+78 silly reify mark deleted [
+78 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@rollup\\rollup-linux-arm64-gnu'
+78 silly reify ]
+79 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@rollup\rollup-linux-arm-musleabihf
+80 silly reify mark deleted [
+80 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@rollup\\rollup-linux-arm-musleabihf'
+80 silly reify ]
+81 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@rollup\rollup-linux-arm-gnueabihf
+82 silly reify mark deleted [
+82 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@rollup\\rollup-linux-arm-gnueabihf'
+82 silly reify ]
+83 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@rollup\rollup-freebsd-x64
+84 silly reify mark deleted [
+84 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@rollup\\rollup-freebsd-x64'
+84 silly reify ]
+85 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@rollup\rollup-freebsd-arm64
+86 silly reify mark deleted [
+86 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@rollup\\rollup-freebsd-arm64'
+86 silly reify ]
+87 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@rollup\rollup-darwin-x64
+88 silly reify mark deleted [
+88 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@rollup\\rollup-darwin-x64'
+88 silly reify ]
+89 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@rollup\rollup-darwin-arm64
+90 silly reify mark deleted [
+90 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@rollup\\rollup-darwin-arm64'
+90 silly reify ]
+91 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@rollup\rollup-android-arm64
+92 silly reify mark deleted [
+92 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@rollup\\rollup-android-arm64'
+92 silly reify ]
+93 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@rollup\rollup-android-arm-eabi
+94 silly reify mark deleted [
+94 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@rollup\\rollup-android-arm-eabi'
+94 silly reify ]
+95 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@img\sharp-win32-ia32
+96 silly reify mark deleted [
+96 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@img\\sharp-win32-ia32'
+96 silly reify ]
+97 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@img\sharp-win32-arm64
+98 silly reify mark deleted [
+98 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@img\\sharp-win32-arm64'
+98 silly reify ]
+99 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@img\sharp-wasm32
+100 silly reify mark deleted [
+100 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@img\\sharp-wasm32'
+100 silly reify ]
+101 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@img\sharp-linuxmusl-x64
+102 silly reify mark deleted [
+102 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@img\\sharp-linuxmusl-x64'
+102 silly reify ]
+103 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@img\sharp-linuxmusl-arm64
+104 silly reify mark deleted [
+104 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@img\\sharp-linuxmusl-arm64'
+104 silly reify ]
+105 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@img\sharp-linux-x64
+106 silly reify mark deleted [
+106 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@img\\sharp-linux-x64'
+106 silly reify ]
+107 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@img\sharp-linux-s390x
+108 silly reify mark deleted [
+108 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@img\\sharp-linux-s390x'
+108 silly reify ]
+109 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@img\sharp-linux-riscv64
+110 silly reify mark deleted [
+110 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@img\\sharp-linux-riscv64'
+110 silly reify ]
+111 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@img\sharp-linux-ppc64
+112 silly reify mark deleted [
+112 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@img\\sharp-linux-ppc64'
+112 silly reify ]
+113 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@img\sharp-linux-arm64
+114 silly reify mark deleted [
+114 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@img\\sharp-linux-arm64'
+114 silly reify ]
+115 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@img\sharp-linux-arm
+116 silly reify mark deleted [
+116 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@img\\sharp-linux-arm'
+116 silly reify ]
+117 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@img\sharp-libvips-linuxmusl-x64
+118 silly reify mark deleted [
+118 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@img\\sharp-libvips-linuxmusl-x64'
+118 silly reify ]
+119 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@img\sharp-libvips-linuxmusl-arm64
+120 silly reify mark deleted [
+120 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@img\\sharp-libvips-linuxmusl-arm64'
+120 silly reify ]
+121 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@img\sharp-libvips-linux-x64
+122 silly reify mark deleted [
+122 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@img\\sharp-libvips-linux-x64'
+122 silly reify ]
+123 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@img\sharp-libvips-linux-s390x
+124 silly reify mark deleted [
+124 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@img\\sharp-libvips-linux-s390x'
+124 silly reify ]
+125 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@img\sharp-libvips-linux-riscv64
+126 silly reify mark deleted [
+126 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@img\\sharp-libvips-linux-riscv64'
+126 silly reify ]
+127 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@img\sharp-libvips-linux-ppc64
+128 silly reify mark deleted [
+128 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@img\\sharp-libvips-linux-ppc64'
+128 silly reify ]
+129 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@img\sharp-libvips-linux-arm64
+130 silly reify mark deleted [
+130 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@img\\sharp-libvips-linux-arm64'
+130 silly reify ]
+131 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@img\sharp-libvips-linux-arm
+132 silly reify mark deleted [
+132 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@img\\sharp-libvips-linux-arm'
+132 silly reify ]
+133 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@img\sharp-libvips-darwin-x64
+134 silly reify mark deleted [
+134 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@img\\sharp-libvips-darwin-x64'
+134 silly reify ]
+135 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@img\sharp-libvips-darwin-arm64
+136 silly reify mark deleted [
+136 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@img\\sharp-libvips-darwin-arm64'
+136 silly reify ]
+137 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@img\sharp-darwin-x64
+138 silly reify mark deleted [
+138 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@img\\sharp-darwin-x64'
+138 silly reify ]
+139 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@img\sharp-darwin-arm64
+140 silly reify mark deleted [
+140 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@img\\sharp-darwin-arm64'
+140 silly reify ]
+141 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\win32-ia32
+142 silly reify mark deleted [
+142 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\win32-ia32'
+142 silly reify ]
+143 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\win32-arm64
+144 silly reify mark deleted [
+144 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\win32-arm64'
+144 silly reify ]
+145 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\sunos-x64
+146 silly reify mark deleted [
+146 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\sunos-x64'
+146 silly reify ]
+147 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\openharmony-arm64
+148 silly reify mark deleted [
+148 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\openharmony-arm64'
+148 silly reify ]
+149 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\openbsd-x64
+150 silly reify mark deleted [
+150 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\openbsd-x64'
+150 silly reify ]
+151 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\openbsd-arm64
+152 silly reify mark deleted [
+152 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\openbsd-arm64'
+152 silly reify ]
+153 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\netbsd-x64
+154 silly reify mark deleted [
+154 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\netbsd-x64'
+154 silly reify ]
+155 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\netbsd-arm64
+156 silly reify mark deleted [
+156 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\netbsd-arm64'
+156 silly reify ]
+157 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\linux-x64
+158 silly reify mark deleted [
+158 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\linux-x64'
+158 silly reify ]
+159 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\linux-s390x
+160 silly reify mark deleted [
+160 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\linux-s390x'
+160 silly reify ]
+161 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\linux-riscv64
+162 silly reify mark deleted [
+162 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\linux-riscv64'
+162 silly reify ]
+163 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\linux-ppc64
+164 silly reify mark deleted [
+164 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\linux-ppc64'
+164 silly reify ]
+165 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\linux-mips64el
+166 silly reify mark deleted [
+166 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\linux-mips64el'
+166 silly reify ]
+167 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\linux-loong64
+168 silly reify mark deleted [
+168 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\linux-loong64'
+168 silly reify ]
+169 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\linux-ia32
+170 silly reify mark deleted [
+170 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\linux-ia32'
+170 silly reify ]
+171 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\linux-arm64
+172 silly reify mark deleted [
+172 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\linux-arm64'
+172 silly reify ]
+173 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\linux-arm
+174 silly reify mark deleted [
+174 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\linux-arm'
+174 silly reify ]
+175 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\freebsd-x64
+176 silly reify mark deleted [
+176 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\freebsd-x64'
+176 silly reify ]
+177 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\freebsd-arm64
+178 silly reify mark deleted [
+178 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\freebsd-arm64'
+178 silly reify ]
+179 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\darwin-x64
+180 silly reify mark deleted [
+180 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\darwin-x64'
+180 silly reify ]
+181 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\darwin-arm64
+182 silly reify mark deleted [
+182 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\darwin-arm64'
+182 silly reify ]
+183 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\android-x64
+184 silly reify mark deleted [
+184 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\android-x64'
+184 silly reify ]
+185 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\android-arm64
+186 silly reify mark deleted [
+186 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\android-arm64'
+186 silly reify ]
+187 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\android-arm
+188 silly reify mark deleted [
+188 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\android-arm'
+188 silly reify ]
+189 verbose reify failed optional dependency D:\portfolio\p\Oussama-Portfolio\node_modules\@esbuild\aix-ppc64
+190 silly reify mark deleted [
+190 silly reify   'D:\\portfolio\\p\\Oussama-Portfolio\\node_modules\\@esbuild\\aix-ppc64'
+190 silly reify ]
+191 http cache zod-to-ts@https://registry.npmjs.org/zod-to-ts/-/zod-to-ts-1.2.0.tgz 1ms (cache hit)
+192 http cache yoctocolors@https://registry.npmjs.org/yoctocolors/-/yoctocolors-2.1.1.tgz 0ms (cache hit)
+193 http cache zod-to-json-schema@https://registry.npmjs.org/zod-to-json-schema/-/zod-to-json-schema-3.25.0.tgz 1ms (cache hit)
+194 http cache zod@https://registry.npmjs.org/zod/-/zod-3.25.76.tgz 0ms (cache hit)
+195 http cache zwitch@https://registry.npmjs.org/zwitch/-/zwitch-2.0.4.tgz 0ms (cache hit)
+196 http cache yocto-spinner@https://registry.npmjs.org/yocto-spinner/-/yocto-spinner-0.2.3.tgz 0ms (cache hit)
+197 http cache yargs-parser@https://registry.npmjs.org/yargs-parser/-/yargs-parser-21.1.1.tgz 0ms (cache hit)
+198 http cache yocto-queue@https://registry.npmjs.org/yocto-queue/-/yocto-queue-1.2.1.tgz 0ms (cache hit)
+199 http cache yallist@https://registry.npmjs.org/yallist/-/yallist-5.0.0.tgz 1ms (cache hit)
+200 http cache wrap-ansi@https://registry.npmjs.org/wrap-ansi/-/wrap-ansi-9.0.0.tgz 0ms (cache hit)
+201 http cache xxhash-wasm@https://registry.npmjs.org/xxhash-wasm/-/xxhash-wasm-1.1.0.tgz 0ms (cache hit)
+202 http cache vitefu@https://registry.npmjs.org/vitefu/-/vitefu-1.1.1.tgz 0ms (cache hit)
+203 http cache which-pm-runs@https://registry.npmjs.org/which-pm-runs/-/which-pm-runs-1.1.0.tgz 0ms (cache hit)
+204 http cache web-namespaces@https://registry.npmjs.org/web-namespaces/-/web-namespaces-2.0.1.tgz 0ms (cache hit)
+205 http cache vite@https://registry.npmjs.org/vite/-/vite-6.4.1.tgz 0ms (cache hit)
+206 http cache vfile-message@https://registry.npmjs.org/vfile-message/-/vfile-message-4.0.2.tgz 0ms (cache hit)
+207 http cache vfile-location@https://registry.npmjs.org/vfile-location/-/vfile-location-5.0.3.tgz 0ms (cache hit)
+208 http cache widest-line@https://registry.npmjs.org/widest-line/-/widest-line-5.0.0.tgz 0ms (cache hit)
+209 http cache unstorage@https://registry.npmjs.org/unstorage/-/unstorage-1.17.3.tgz 0ms (cache hit)
+210 http cache unist-util-visit-parents@https://registry.npmjs.org/unist-util-visit-parents/-/unist-util-visit-parents-6.0.2.tgz 0ms (cache hit)
+211 http cache unist-util-visit@https://registry.npmjs.org/unist-util-visit/-/unist-util-visit-5.0.0.tgz 0ms (cache hit)
+212 http cache unist-util-stringify-position@https://registry.npmjs.org/unist-util-stringify-position/-/unist-util-stringify-position-4.0.0.tgz 0ms (cache hit)
+213 http cache vfile@https://registry.npmjs.org/vfile/-/vfile-6.0.3.tgz 0ms (cache hit)
+214 http cache unist-util-remove-position@https://registry.npmjs.org/unist-util-remove-position/-/unist-util-remove-position-5.0.0.tgz 0ms (cache hit)
+215 http cache unist-util-position@https://registry.npmjs.org/unist-util-position/-/unist-util-position-5.0.0.tgz 0ms (cache hit)
+216 http cache unist-util-visit-children@https://registry.npmjs.org/unist-util-visit-children/-/unist-util-visit-children-3.0.0.tgz 0ms (cache hit)
+217 http cache unist-util-find-after@https://registry.npmjs.org/unist-util-find-after/-/unist-util-find-after-5.0.0.tgz 0ms (cache hit)
+218 http cache unist-util-is@https://registry.npmjs.org/unist-util-is/-/unist-util-is-6.0.0.tgz 0ms (cache hit)
+219 http cache unist-util-modify-children@https://registry.npmjs.org/unist-util-modify-children/-/unist-util-modify-children-4.0.0.tgz 0ms (cache hit)
+220 http cache unicode-trie@https://registry.npmjs.org/unicode-trie/-/unicode-trie-2.0.0.tgz 0ms (cache hit)
+221 http cache unified@https://registry.npmjs.org/unified/-/unified-11.0.5.tgz 0ms (cache hit)
+222 http cache undici-types@https://registry.npmjs.org/undici-types/-/undici-types-7.8.0.tgz 0ms (cache hit)
+223 http cache unifont@https://registry.npmjs.org/unifont/-/unifont-0.6.0.tgz 0ms (cache hit)
+224 http cache uncrypto@https://registry.npmjs.org/uncrypto/-/uncrypto-0.1.3.tgz 0ms (cache hit)
+225 http cache unicode-properties@https://registry.npmjs.org/unicode-properties/-/unicode-properties-1.4.1.tgz 0ms (cache hit)
+226 http cache ultrahtml@https://registry.npmjs.org/ultrahtml/-/ultrahtml-1.6.0.tgz 0ms (cache hit)
+227 http cache typescript@https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz 0ms (cache hit)
+228 http cache ufo@https://registry.npmjs.org/ufo/-/ufo-1.6.1.tgz 0ms (cache hit)
+229 http cache type-fest@https://registry.npmjs.org/type-fest/-/type-fest-4.41.0.tgz 0ms (cache hit)
+230 http cache tslib@https://registry.npmjs.org/tslib/-/tslib-2.8.1.tgz 0ms (cache hit)
+231 http cache tsconfck@https://registry.npmjs.org/tsconfck/-/tsconfck-3.1.6.tgz 0ms (cache hit)
+232 http cache tinyglobby@https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.15.tgz 0ms (cache hit)
+233 http cache trough@https://registry.npmjs.org/trough/-/trough-2.2.0.tgz 1ms (cache hit)
+234 http cache trim-lines@https://registry.npmjs.org/trim-lines/-/trim-lines-3.0.1.tgz 0ms (cache hit)
+235 http cache tiny-inflate@https://registry.npmjs.org/tiny-inflate/-/tiny-inflate-1.0.3.tgz 0ms (cache hit)
+236 http cache tinyexec@https://registry.npmjs.org/tinyexec/-/tinyexec-1.0.2.tgz 0ms (cache hit)
+237 http cache tapable@https://registry.npmjs.org/tapable/-/tapable-2.2.2.tgz 0ms (cache hit)
+238 http cache tar@https://registry.npmjs.org/tar/-/tar-7.4.3.tgz 0ms (cache hit)
+239 http cache tailwindcss@https://registry.npmjs.org/tailwindcss/-/tailwindcss-4.1.11.tgz 0ms (cache hit)
+240 http cache svgo@https://registry.npmjs.org/svgo/-/svgo-4.0.0.tgz 0ms (cache hit)
+241 http cache string-width@https://registry.npmjs.org/string-width/-/string-width-7.2.0.tgz 0ms (cache hit)
+242 http cache space-separated-tokens@https://registry.npmjs.org/space-separated-tokens/-/space-separated-tokens-2.0.2.tgz 0ms (cache hit)
+243 http cache strip-ansi@https://registry.npmjs.org/strip-ansi/-/strip-ansi-7.1.0.tgz 0ms (cache hit)
+244 http cache smol-toml@https://registry.npmjs.org/smol-toml/-/smol-toml-1.5.2.tgz 0ms (cache hit)
+245 http cache source-map-js@https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.1.tgz 0ms (cache hit)
+246 http cache stringify-entities@https://registry.npmjs.org/stringify-entities/-/stringify-entities-4.0.4.tgz 0ms (cache hit)
+247 http cache sisteransi@https://registry.npmjs.org/sisteransi/-/sisteransi-1.0.5.tgz 0ms (cache hit)
+248 http cache shiki@https://registry.npmjs.org/shiki/-/shiki-3.19.0.tgz 0ms (cache hit)
+249 http cache sharp@https://registry.npmjs.org/sharp/-/sharp-0.34.5.tgz 0ms (cache hit)
+250 http cache sax@https://registry.npmjs.org/sax/-/sax-1.4.3.tgz 0ms (cache hit)
+251 http cache semver@https://registry.npmjs.org/semver/-/semver-7.7.3.tgz 0ms (cache hit)
+252 http cache rollup@https://registry.npmjs.org/rollup/-/rollup-4.45.1.tgz 0ms (cache hit)
+253 http cache retext-stringify@https://registry.npmjs.org/retext-stringify/-/retext-stringify-4.0.0.tgz 1ms (cache hit)
+254 http cache retext-latin@https://registry.npmjs.org/retext-latin/-/retext-latin-4.0.0.tgz 0ms (cache hit)
+255 http cache retext@https://registry.npmjs.org/retext/-/retext-9.0.0.tgz 0ms (cache hit)
+256 http cache retext-smartypants@https://registry.npmjs.org/retext-smartypants/-/retext-smartypants-6.2.0.tgz 0ms (cache hit)
+257 http cache remark-smartypants@https://registry.npmjs.org/remark-smartypants/-/remark-smartypants-3.0.2.tgz 0ms (cache hit)
+258 http cache remark-stringify@https://registry.npmjs.org/remark-stringify/-/remark-stringify-11.0.0.tgz 0ms (cache hit)
+259 http cache restructure@https://registry.npmjs.org/restructure/-/restructure-3.0.2.tgz 0ms (cache hit)
+260 http cache remark-rehype@https://registry.npmjs.org/remark-rehype/-/remark-rehype-11.1.2.tgz 0ms (cache hit)
+261 http cache remark-parse@https://registry.npmjs.org/remark-parse/-/remark-parse-11.0.0.tgz 0ms (cache hit)
+262 http cache remark-gfm@https://registry.npmjs.org/remark-gfm/-/remark-gfm-4.0.1.tgz 0ms (cache hit)
+263 http cache rehype-raw@https://registry.npmjs.org/rehype-raw/-/rehype-raw-7.0.0.tgz 0ms (cache hit)
+264 http cache rehype-stringify@https://registry.npmjs.org/rehype-stringify/-/rehype-stringify-10.0.1.tgz 0ms (cache hit)
+265 http cache rehype@https://registry.npmjs.org/rehype/-/rehype-13.0.2.tgz 0ms (cache hit)
+266 http cache rehype-parse@https://registry.npmjs.org/rehype-parse/-/rehype-parse-9.0.1.tgz 0ms (cache hit)
+267 http cache regex-utilities@https://registry.npmjs.org/regex-utilities/-/regex-utilities-2.3.0.tgz 0ms (cache hit)
+268 http cache regex-recursion@https://registry.npmjs.org/regex-recursion/-/regex-recursion-6.0.2.tgz 0ms (cache hit)
+269 http cache regex@https://registry.npmjs.org/regex/-/regex-6.1.0.tgz 0ms (cache hit)
+270 http cache radix3@https://registry.npmjs.org/radix3/-/radix3-1.1.2.tgz 0ms (cache hit)
+271 http cache property-information@https://registry.npmjs.org/property-information/-/property-information-7.1.0.tgz 0ms (cache hit)
+272 http cache prompts@https://registry.npmjs.org/prompts/-/prompts-2.4.2.tgz 0ms (cache hit)
+273 http cache readdirp@https://registry.npmjs.org/readdirp/-/readdirp-4.1.2.tgz 0ms (cache hit)
+274 http cache prismjs@https://registry.npmjs.org/prismjs/-/prismjs-1.30.0.tgz 0ms (cache hit)
+275 http cache picomatch@https://registry.npmjs.org/picomatch/-/picomatch-4.0.3.tgz 0ms (cache hit)
+276 http cache postcss@https://registry.npmjs.org/postcss/-/postcss-8.5.6.tgz 0ms (cache hit)
+277 http cache picocolors@https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz 0ms (cache hit)
+278 http cache piccolore@https://registry.npmjs.org/piccolore/-/piccolore-0.1.3.tgz 0ms (cache hit)
+279 http cache parse5@https://registry.npmjs.org/parse5/-/parse5-7.3.0.tgz 0ms (cache hit)
+280 http cache parse-latin@https://registry.npmjs.org/parse-latin/-/parse-latin-7.0.0.tgz 0ms (cache hit)
+281 http cache pako@https://registry.npmjs.org/pako/-/pako-0.2.9.tgz 0ms (cache hit)
+282 http cache package-manager-detector@https://registry.npmjs.org/package-manager-detector/-/package-manager-detector-1.6.0.tgz 0ms (cache hit)
+283 http cache p-timeout@https://registry.npmjs.org/p-timeout/-/p-timeout-6.1.4.tgz 0ms (cache hit)
+284 http cache oniguruma-to-es@https://registry.npmjs.org/oniguruma-to-es/-/oniguruma-to-es-4.3.4.tgz 0ms (cache hit)
+285 http cache p-limit@https://registry.npmjs.org/p-limit/-/p-limit-6.2.0.tgz 0ms (cache hit)
+286 http cache oniguruma-parser@https://registry.npmjs.org/oniguruma-parser/-/oniguruma-parser-0.12.1.tgz 0ms (cache hit)
+287 http cache p-queue@https://registry.npmjs.org/p-queue/-/p-queue-8.1.1.tgz 0ms (cache hit)
+288 http cache ohash@https://registry.npmjs.org/ohash/-/ohash-2.0.11.tgz 0ms (cache hit)
+289 http cache nth-check@https://registry.npmjs.org/nth-check/-/nth-check-2.1.1.tgz 0ms (cache hit)
+290 http cache ofetch@https://registry.npmjs.org/ofetch/-/ofetch-1.5.1.tgz 0ms (cache hit)
+291 http cache normalize-path@https://registry.npmjs.org/normalize-path/-/normalize-path-3.0.0.tgz 0ms (cache hit)
+292 http cache nlcst-to-string@https://registry.npmjs.org/nlcst-to-string/-/nlcst-to-string-4.0.0.tgz 0ms (cache hit)
+293 http cache node-fetch-native@https://registry.npmjs.org/node-fetch-native/-/node-fetch-native-1.6.7.tgz 0ms (cache hit)
+294 http cache neotraverse@https://registry.npmjs.org/neotraverse/-/neotraverse-0.6.18.tgz 0ms (cache hit)
+295 http cache node-mock-http@https://registry.npmjs.org/node-mock-http/-/node-mock-http-1.0.4.tgz 0ms (cache hit)
+296 http cache ms@https://registry.npmjs.org/ms/-/ms-2.1.3.tgz 0ms (cache hit)
+297 http cache nanoid@https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz 0ms (cache hit)
+298 http cache minizlib@https://registry.npmjs.org/minizlib/-/minizlib-3.0.2.tgz 0ms (cache hit)
+299 http cache minipass@https://registry.npmjs.org/minipass/-/minipass-7.1.2.tgz 0ms (cache hit)
+300 http cache micromark-util-symbol@https://registry.npmjs.org/micromark-util-symbol/-/micromark-util-symbol-2.0.1.tgz 0ms (cache hit)
+301 http cache micromark-util-types@https://registry.npmjs.org/micromark-util-types/-/micromark-util-types-2.0.2.tgz 0ms (cache hit)
+302 http cache micromark-util-sanitize-uri@https://registry.npmjs.org/micromark-util-sanitize-uri/-/micromark-util-sanitize-uri-2.0.1.tgz 0ms (cache hit)
+303 http cache micromark-util-subtokenize@https://registry.npmjs.org/micromark-util-subtokenize/-/micromark-util-subtokenize-2.1.0.tgz 0ms (cache hit)
+304 http cache micromark-util-resolve-all@https://registry.npmjs.org/micromark-util-resolve-all/-/micromark-util-resolve-all-2.0.1.tgz 0ms (cache hit)
+305 http cache mkdirp@https://registry.npmjs.org/mkdirp/-/mkdirp-3.0.1.tgz 0ms (cache hit)
+306 http cache micromark-util-html-tag-name@https://registry.npmjs.org/micromark-util-html-tag-name/-/micromark-util-html-tag-name-2.0.1.tgz 0ms (cache hit)
+307 http cache micromark-util-normalize-identifier@https://registry.npmjs.org/micromark-util-normalize-identifier/-/micromark-util-normalize-identifier-2.0.1.tgz 0ms (cache hit)
+308 http cache micromark-util-encode@https://registry.npmjs.org/micromark-util-encode/-/micromark-util-encode-2.0.1.tgz 0ms (cache hit)
+309 http cache micromark-util-decode-string@https://registry.npmjs.org/micromark-util-decode-string/-/micromark-util-decode-string-2.0.1.tgz 0ms (cache hit)
+310 http cache micromark-util-decode-numeric-character-reference@https://registry.npmjs.org/micromark-util-decode-numeric-character-reference/-/micromark-util-decode-numeric-character-reference-2.0.2.tgz 0ms (cache hit)
+311 http cache micromark-util-classify-character@https://registry.npmjs.org/micromark-util-classify-character/-/micromark-util-classify-character-2.0.1.tgz 0ms (cache hit)
+312 http cache micromark-util-combine-extensions@https://registry.npmjs.org/micromark-util-combine-extensions/-/micromark-util-combine-extensions-2.0.1.tgz 0ms (cache hit)
+313 http cache micromark-util-chunked@https://registry.npmjs.org/micromark-util-chunked/-/micromark-util-chunked-2.0.1.tgz 0ms (cache hit)
+314 http cache micromark-util-character@https://registry.npmjs.org/micromark-util-character/-/micromark-util-character-2.1.1.tgz 0ms (cache hit)
+315 http cache mrmime@https://registry.npmjs.org/mrmime/-/mrmime-2.0.1.tgz 1ms (cache hit)
+316 http cache micromark-factory-title@https://registry.npmjs.org/micromark-factory-title/-/micromark-factory-title-2.0.1.tgz 0ms (cache hit)
+317 http cache micromark-factory-whitespace@https://registry.npmjs.org/micromark-factory-whitespace/-/micromark-factory-whitespace-2.0.1.tgz 0ms (cache hit)
+318 http cache micromark-factory-space@https://registry.npmjs.org/micromark-factory-space/-/micromark-factory-space-2.0.1.tgz 0ms (cache hit)
+319 http cache micromark-extension-gfm-task-list-item@https://registry.npmjs.org/micromark-extension-gfm-task-list-item/-/micromark-extension-gfm-task-list-item-2.1.0.tgz 0ms (cache hit)
+320 http cache micromark-factory-destination@https://registry.npmjs.org/micromark-factory-destination/-/micromark-factory-destination-2.0.1.tgz 0ms (cache hit)
+321 http cache micromark-extension-gfm-tagfilter@https://registry.npmjs.org/micromark-extension-gfm-tagfilter/-/micromark-extension-gfm-tagfilter-2.0.0.tgz 0ms (cache hit)
+322 http cache micromark-factory-label@https://registry.npmjs.org/micromark-factory-label/-/micromark-factory-label-2.0.1.tgz 0ms (cache hit)
+323 http cache micromark-extension-gfm-table@https://registry.npmjs.org/micromark-extension-gfm-table/-/micromark-extension-gfm-table-2.1.1.tgz 0ms (cache hit)
+324 http cache micromark-extension-gfm-strikethrough@https://registry.npmjs.org/micromark-extension-gfm-strikethrough/-/micromark-extension-gfm-strikethrough-2.1.0.tgz 0ms (cache hit)
+325 http cache micromark-extension-gfm-footnote@https://registry.npmjs.org/micromark-extension-gfm-footnote/-/micromark-extension-gfm-footnote-2.1.0.tgz 0ms (cache hit)
+326 http cache micromark-extension-gfm-autolink-literal@https://registry.npmjs.org/micromark-extension-gfm-autolink-literal/-/micromark-extension-gfm-autolink-literal-2.1.0.tgz 0ms (cache hit)
+327 http cache micromark-extension-gfm@https://registry.npmjs.org/micromark-extension-gfm/-/micromark-extension-gfm-3.0.0.tgz 1ms (cache hit)
+328 http cache micromark-core-commonmark@https://registry.npmjs.org/micromark-core-commonmark/-/micromark-core-commonmark-2.0.3.tgz 0ms (cache hit)
+329 http cache micromark@https://registry.npmjs.org/micromark/-/micromark-4.0.2.tgz 0ms (cache hit)
+330 http cache mdast-util-to-string@https://registry.npmjs.org/mdast-util-to-string/-/mdast-util-to-string-4.0.0.tgz 0ms (cache hit)
+331 http cache mdast-util-to-markdown@https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-2.1.2.tgz 0ms (cache hit)
+332 http cache mdn-data@https://registry.npmjs.org/mdn-data/-/mdn-data-2.12.2.tgz 0ms (cache hit)
+333 http cache mdast-util-phrasing@https://registry.npmjs.org/mdast-util-phrasing/-/mdast-util-phrasing-4.1.0.tgz 0ms (cache hit)
+334 http cache mdast-util-gfm-task-list-item@https://registry.npmjs.org/mdast-util-gfm-task-list-item/-/mdast-util-gfm-task-list-item-2.0.0.tgz 0ms (cache hit)
+335 http cache mdast-util-to-hast@https://registry.npmjs.org/mdast-util-to-hast/-/mdast-util-to-hast-13.2.1.tgz 0ms (cache hit)
+336 http cache mdast-util-gfm-table@https://registry.npmjs.org/mdast-util-gfm-table/-/mdast-util-gfm-table-2.0.0.tgz 0ms (cache hit)
+337 http cache mdast-util-gfm-footnote@https://registry.npmjs.org/mdast-util-gfm-footnote/-/mdast-util-gfm-footnote-2.1.0.tgz 0ms (cache hit)
+338 http cache mdast-util-gfm-autolink-literal@https://registry.npmjs.org/mdast-util-gfm-autolink-literal/-/mdast-util-gfm-autolink-literal-2.0.1.tgz 0ms (cache hit)
+339 http cache mdast-util-gfm-strikethrough@https://registry.npmjs.org/mdast-util-gfm-strikethrough/-/mdast-util-gfm-strikethrough-2.0.0.tgz 0ms (cache hit)
+340 http cache mdast-util-from-markdown@https://registry.npmjs.org/mdast-util-from-markdown/-/mdast-util-from-markdown-2.0.2.tgz 0ms (cache hit)
+341 http cache mdast-util-gfm@https://registry.npmjs.org/mdast-util-gfm/-/mdast-util-gfm-3.1.0.tgz 0ms (cache hit)
+342 http cache mdast-util-find-and-replace@https://registry.npmjs.org/mdast-util-find-and-replace/-/mdast-util-find-and-replace-3.0.2.tgz 0ms (cache hit)
+343 http cache mdast-util-definitions@https://registry.npmjs.org/mdast-util-definitions/-/mdast-util-definitions-6.0.0.tgz 0ms (cache hit)
+344 http cache magic-string@https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz 0ms (cache hit)
+345 http cache markdown-table@https://registry.npmjs.org/markdown-table/-/markdown-table-3.0.4.tgz 0ms (cache hit)
+346 http cache magicast@https://registry.npmjs.org/magicast/-/magicast-0.5.1.tgz 0ms (cache hit)
+347 http cache lru-cache@https://registry.npmjs.org/lru-cache/-/lru-cache-10.4.3.tgz 0ms (cache hit)
+348 http cache longest-streak@https://registry.npmjs.org/longest-streak/-/longest-streak-3.1.0.tgz 0ms (cache hit)
+349 http cache lightningcss@https://registry.npmjs.org/lightningcss/-/lightningcss-1.30.1.tgz 0ms (cache hit)
+350 http cache js-yaml@https://registry.npmjs.org/js-yaml/-/js-yaml-4.1.1.tgz 0ms (cache hit)
+351 http cache jiti@https://registry.npmjs.org/jiti/-/jiti-2.5.1.tgz 0ms (cache hit)
+352 http cache lightningcss-win32-x64-msvc@https://registry.npmjs.org/lightningcss-win32-x64-msvc/-/lightningcss-win32-x64-msvc-1.30.1.tgz 0ms (cache hit)
+353 http cache is-wsl@https://registry.npmjs.org/is-wsl/-/is-wsl-3.1.0.tgz 1ms (cache hit)
+354 http cache is-plain-obj@https://registry.npmjs.org/is-plain-obj/-/is-plain-obj-4.1.0.tgz 1ms (cache hit)
+355 http cache is-inside-container@https://registry.npmjs.org/is-inside-container/-/is-inside-container-1.0.0.tgz 0ms (cache hit)
+356 http cache iron-webcrypto@https://registry.npmjs.org/iron-webcrypto/-/iron-webcrypto-1.2.1.tgz 0ms (cache hit)
+357 http cache is-fullwidth-code-point@https://registry.npmjs.org/is-fullwidth-code-point/-/is-fullwidth-code-point-3.0.0.tgz 0ms (cache hit)
+358 http cache is-docker@https://registry.npmjs.org/is-docker/-/is-docker-3.0.0.tgz 0ms (cache hit)
+359 http cache http-cache-semantics@https://registry.npmjs.org/http-cache-semantics/-/http-cache-semantics-4.2.0.tgz 0ms (cache hit)
+360 http cache import-meta-resolve@https://registry.npmjs.org/import-meta-resolve/-/import-meta-resolve-4.2.0.tgz 0ms (cache hit)
+361 http cache html-void-elements@https://registry.npmjs.org/html-void-elements/-/html-void-elements-3.0.0.tgz 0ms (cache hit)
+362 http cache hastscript@https://registry.npmjs.org/hastscript/-/hastscript-9.0.1.tgz 0ms (cache hit)
+363 http cache html-escaper@https://registry.npmjs.org/html-escaper/-/html-escaper-3.0.3.tgz 0ms (cache hit)
+364 http cache hast-util-whitespace@https://registry.npmjs.org/hast-util-whitespace/-/hast-util-whitespace-3.0.0.tgz 1ms (cache hit)
+365 http cache hast-util-to-parse5@https://registry.npmjs.org/hast-util-to-parse5/-/hast-util-to-parse5-8.0.1.tgz 0ms (cache hit)
+366 http cache hast-util-to-text@https://registry.npmjs.org/hast-util-to-text/-/hast-util-to-text-4.0.2.tgz 0ms (cache hit)
+367 http cache hast-util-parse-selector@https://registry.npmjs.org/hast-util-parse-selector/-/hast-util-parse-selector-4.0.0.tgz 0ms (cache hit)
+368 http cache hast-util-raw@https://registry.npmjs.org/hast-util-raw/-/hast-util-raw-9.1.0.tgz 0ms (cache hit)
+369 http cache hast-util-to-html@https://registry.npmjs.org/hast-util-to-html/-/hast-util-to-html-9.0.5.tgz 0ms (cache hit)
+370 http cache hast-util-is-element@https://registry.npmjs.org/hast-util-is-element/-/hast-util-is-element-3.0.0.tgz 0ms (cache hit)
+371 http cache hast-util-from-parse5@https://registry.npmjs.org/hast-util-from-parse5/-/hast-util-from-parse5-8.0.3.tgz 0ms (cache hit)
+372 http cache hast-util-from-html@https://registry.npmjs.org/hast-util-from-html/-/hast-util-from-html-2.0.3.tgz 0ms (cache hit)
+373 http cache h3@https://registry.npmjs.org/h3/-/h3-1.15.4.tgz 0ms (cache hit)
+374 http cache graceful-fs@https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.11.tgz 0ms (cache hit)
+375 http cache fontkit@https://registry.npmjs.org/fontkit/-/fontkit-2.0.4.tgz 0ms (cache hit)
+376 http cache github-slugger@https://registry.npmjs.org/github-slugger/-/github-slugger-2.0.0.tgz 0ms (cache hit)
+377 http cache fontace@https://registry.npmjs.org/fontace/-/fontace-0.3.1.tgz 0ms (cache hit)
+378 http cache get-east-asian-width@https://registry.npmjs.org/get-east-asian-width/-/get-east-asian-width-1.3.0.tgz 0ms (cache hit)
+379 http cache flattie@https://registry.npmjs.org/flattie/-/flattie-1.1.1.tgz 0ms (cache hit)
+380 http cache fdir@https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz 0ms (cache hit)
+381 http cache extend@https://registry.npmjs.org/extend/-/extend-3.0.2.tgz 0ms (cache hit)
+382 http cache fast-deep-equal@https://registry.npmjs.org/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz 0ms (cache hit)
+383 http cache eventemitter3@https://registry.npmjs.org/eventemitter3/-/eventemitter3-5.0.1.tgz 0ms (cache hit)
+384 http cache estree-walker@https://registry.npmjs.org/estree-walker/-/estree-walker-3.0.3.tgz 0ms (cache hit)
+385 http cache es-module-lexer@https://registry.npmjs.org/es-module-lexer/-/es-module-lexer-1.7.0.tgz 0ms (cache hit)
+386 http cache escape-string-regexp@https://registry.npmjs.org/escape-string-regexp/-/escape-string-regexp-5.0.0.tgz 0ms (cache hit)
+387 http cache esbuild@https://registry.npmjs.org/esbuild/-/esbuild-0.25.8.tgz 0ms (cache hit)
+388 http cache entities@https://registry.npmjs.org/entities/-/entities-6.0.1.tgz 0ms (cache hit)
+389 http cache emoji-regex@https://registry.npmjs.org/emoji-regex/-/emoji-regex-10.4.0.tgz 0ms (cache hit)
+390 http cache enhanced-resolve@https://registry.npmjs.org/enhanced-resolve/-/enhanced-resolve-5.18.2.tgz 0ms (cache hit)
+391 http cache dset@https://registry.npmjs.org/dset/-/dset-3.1.4.tgz 0ms (cache hit)
+392 http cache domelementtype@https://registry.npmjs.org/domelementtype/-/domelementtype-2.3.0.tgz 0ms (cache hit)
+393 http cache domhandler@https://registry.npmjs.org/domhandler/-/domhandler-5.0.3.tgz 0ms (cache hit)
+394 http cache domutils@https://registry.npmjs.org/domutils/-/domutils-3.2.2.tgz 0ms (cache hit)
+395 http cache dfa@https://registry.npmjs.org/dfa/-/dfa-1.2.0.tgz 0ms (cache hit)
+396 http cache dlv@https://registry.npmjs.org/dlv/-/dlv-1.1.3.tgz 0ms (cache hit)
+397 http cache dom-serializer@https://registry.npmjs.org/dom-serializer/-/dom-serializer-2.0.0.tgz 0ms (cache hit)
+398 http cache diff@https://registry.npmjs.org/diff/-/diff-5.2.0.tgz 0ms (cache hit)
+399 http cache devalue@https://registry.npmjs.org/devalue/-/devalue-5.6.1.tgz 0ms (cache hit)
+400 http cache devlop@https://registry.npmjs.org/devlop/-/devlop-1.1.0.tgz 0ms (cache hit)
+401 http cache deterministic-object-hash@https://registry.npmjs.org/deterministic-object-hash/-/deterministic-object-hash-2.0.2.tgz 0ms (cache hit)
+402 http cache detect-libc@https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz 0ms (cache hit)
+403 http cache dequal@https://registry.npmjs.org/dequal/-/dequal-2.0.3.tgz 0ms (cache hit)
+404 http cache destr@https://registry.npmjs.org/destr/-/destr-2.0.5.tgz 0ms (cache hit)
+405 http cache defu@https://registry.npmjs.org/defu/-/defu-6.1.4.tgz 0ms (cache hit)
+406 http cache csso@https://registry.npmjs.org/csso/-/csso-5.0.5.tgz 0ms (cache hit)
+407 http cache debug@https://registry.npmjs.org/debug/-/debug-4.4.3.tgz 0ms (cache hit)
+408 http cache decode-named-character-reference@https://registry.npmjs.org/decode-named-character-reference/-/decode-named-character-reference-1.2.0.tgz 0ms (cache hit)
+409 http cache css-what@https://registry.npmjs.org/css-what/-/css-what-6.2.2.tgz 0ms (cache hit)
+410 http cache css-tree@https://registry.npmjs.org/css-tree/-/css-tree-3.1.0.tgz 0ms (cache hit)
+411 http cache cssesc@https://registry.npmjs.org/cssesc/-/cssesc-3.0.0.tgz 0ms (cache hit)
+412 http cache css-select@https://registry.npmjs.org/css-select/-/css-select-5.2.2.tgz 0ms (cache hit)
+413 http cache cookie-es@https://registry.npmjs.org/cookie-es/-/cookie-es-1.2.2.tgz 0ms (cache hit)
+414 http cache crossws@https://registry.npmjs.org/crossws/-/crossws-0.3.5.tgz 0ms (cache hit)
+415 http cache cookie@https://registry.npmjs.org/cookie/-/cookie-1.0.2.tgz 0ms (cache hit)
+416 http cache commander@https://registry.npmjs.org/commander/-/commander-11.1.0.tgz 0ms (cache hit)
+417 http cache common-ancestor-path@https://registry.npmjs.org/common-ancestor-path/-/common-ancestor-path-1.0.1.tgz 0ms (cache hit)
+418 http cache comma-separated-tokens@https://registry.npmjs.org/comma-separated-tokens/-/comma-separated-tokens-2.0.3.tgz 0ms (cache hit)
+419 http cache clsx@https://registry.npmjs.org/clsx/-/clsx-2.1.1.tgz 0ms (cache hit)
+420 http cache clone@https://registry.npmjs.org/clone/-/clone-2.1.2.tgz 0ms (cache hit)
+421 http cache ci-info@https://registry.npmjs.org/ci-info/-/ci-info-4.3.1.tgz 0ms (cache hit)
+422 http cache cli-boxes@https://registry.npmjs.org/cli-boxes/-/cli-boxes-3.0.0.tgz 0ms (cache hit)
+423 http cache character-entities-legacy@https://registry.npmjs.org/character-entities-legacy/-/character-entities-legacy-3.0.0.tgz 0ms (cache hit)
+424 http cache chokidar@https://registry.npmjs.org/chokidar/-/chokidar-4.0.3.tgz 0ms (cache hit)
+425 http cache chownr@https://registry.npmjs.org/chownr/-/chownr-3.0.0.tgz 0ms (cache hit)
+426 http cache character-entities-html4@https://registry.npmjs.org/character-entities-html4/-/character-entities-html4-2.1.0.tgz 0ms (cache hit)
+427 http cache character-entities@https://registry.npmjs.org/character-entities/-/character-entities-2.0.2.tgz 0ms (cache hit)
+428 http cache ccount@https://registry.npmjs.org/ccount/-/ccount-2.0.1.tgz 0ms (cache hit)
+429 http cache chalk@https://registry.npmjs.org/chalk/-/chalk-5.4.1.tgz 0ms (cache hit)
+430 http cache camelcase@https://registry.npmjs.org/camelcase/-/camelcase-8.0.0.tgz 0ms (cache hit)
+431 http cache boxen@https://registry.npmjs.org/boxen/-/boxen-8.0.1.tgz 0ms (cache hit)
+432 http cache brotli@https://registry.npmjs.org/brotli/-/brotli-1.3.3.tgz 0ms (cache hit)
+433 http cache boolbase@https://registry.npmjs.org/boolbase/-/boolbase-1.0.0.tgz 0ms (cache hit)
+434 http cache base-64@https://registry.npmjs.org/base-64/-/base-64-1.0.0.tgz 0ms (cache hit)
+435 http cache bail@https://registry.npmjs.org/bail/-/bail-2.0.2.tgz 0ms (cache hit)
+436 http cache base64-js@https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz 0ms (cache hit)
+437 http cache astro@https://registry.npmjs.org/astro/-/astro-5.16.5.tgz 1ms (cache hit)
+438 http cache axobject-query@https://registry.npmjs.org/axobject-query/-/axobject-query-4.1.0.tgz 0ms (cache hit)
+439 http cache aria-query@https://registry.npmjs.org/aria-query/-/aria-query-5.3.2.tgz 0ms (cache hit)
+440 http cache anymatch@https://registry.npmjs.org/anymatch/-/anymatch-3.1.3.tgz 0ms (cache hit)
+441 http cache array-iterate@https://registry.npmjs.org/array-iterate/-/array-iterate-2.0.1.tgz 0ms (cache hit)
+442 http cache argparse@https://registry.npmjs.org/argparse/-/argparse-2.0.1.tgz 0ms (cache hit)
+443 http cache ansi-styles@https://registry.npmjs.org/ansi-styles/-/ansi-styles-6.2.1.tgz 0ms (cache hit)
+444 http cache ansi-regex@https://registry.npmjs.org/ansi-regex/-/ansi-regex-6.1.0.tgz 0ms (cache hit)
+445 http cache ansi-align@https://registry.npmjs.org/ansi-align/-/ansi-align-3.0.1.tgz 0ms (cache hit)
+446 http cache acorn@https://registry.npmjs.org/acorn/-/acorn-8.15.0.tgz 0ms (cache hit)
+447 http cache @ungap/structured-clone@https://registry.npmjs.org/@ungap/structured-clone/-/structured-clone-1.3.0.tgz 0ms (cache hit)
+448 http cache @types/unist@https://registry.npmjs.org/@types/unist/-/unist-3.0.3.tgz 0ms (cache hit)
+449 http cache @types/node@https://registry.npmjs.org/@types/node/-/node-24.1.0.tgz 0ms (cache hit)
+450 http cache @types/nlcst@https://registry.npmjs.org/@types/nlcst/-/nlcst-2.0.3.tgz 0ms (cache hit)
+451 http cache @types/ms@https://registry.npmjs.org/@types/ms/-/ms-2.1.0.tgz 0ms (cache hit)
+452 http cache @types/mdast@https://registry.npmjs.org/@types/mdast/-/mdast-4.0.4.tgz 0ms (cache hit)
+453 http cache @types/hast@https://registry.npmjs.org/@types/hast/-/hast-3.0.4.tgz 0ms (cache hit)
+454 http cache @types/estree@https://registry.npmjs.org/@types/estree/-/estree-1.0.8.tgz 0ms (cache hit)
+455 http cache @types/debug@https://registry.npmjs.org/@types/debug/-/debug-4.1.12.tgz 0ms (cache hit)
+456 http cache @types/fontkit@https://registry.npmjs.org/@types/fontkit/-/fontkit-2.0.8.tgz 0ms (cache hit)
+457 http cache @tailwindcss/vite@https://registry.npmjs.org/@tailwindcss/vite/-/vite-4.1.11.tgz 0ms (cache hit)
+458 http cache @swc/helpers@https://registry.npmjs.org/@swc/helpers/-/helpers-0.5.17.tgz 0ms (cache hit)
+459 http cache @shikijs/vscode-textmate@https://registry.npmjs.org/@shikijs/vscode-textmate/-/vscode-textmate-10.0.2.tgz 0ms (cache hit)
+460 http cache @tailwindcss/oxide-win32-x64-msvc@https://registry.npmjs.org/@tailwindcss/oxide-win32-x64-msvc/-/oxide-win32-x64-msvc-4.1.11.tgz 0ms (cache hit)
+461 http cache @tailwindcss/oxide@https://registry.npmjs.org/@tailwindcss/oxide/-/oxide-4.1.11.tgz 0ms (cache hit)
+462 http cache @tailwindcss/node@https://registry.npmjs.org/@tailwindcss/node/-/node-4.1.11.tgz 0ms (cache hit)
+463 http cache @shikijs/types@https://registry.npmjs.org/@shikijs/types/-/types-3.19.0.tgz 0ms (cache hit)
+464 http cache @shikijs/themes@https://registry.npmjs.org/@shikijs/themes/-/themes-3.19.0.tgz 0ms (cache hit)
+465 http cache @shikijs/langs@https://registry.npmjs.org/@shikijs/langs/-/langs-3.19.0.tgz 0ms (cache hit)
+466 http cache @shikijs/core@https://registry.npmjs.org/@shikijs/core/-/core-3.19.0.tgz 0ms (cache hit)
+467 http cache @shikijs/engine-javascript@https://registry.npmjs.org/@shikijs/engine-javascript/-/engine-javascript-3.19.0.tgz 0ms (cache hit)
+468 http cache @rollup/rollup-win32-x64-msvc@https://registry.npmjs.org/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.45.1.tgz 0ms (cache hit)
+469 http cache @rollup/pluginutils@https://registry.npmjs.org/@rollup/pluginutils/-/pluginutils-5.3.0.tgz 0ms (cache hit)
+470 http cache @oslojs/encoding@https://registry.npmjs.org/@oslojs/encoding/-/encoding-1.1.0.tgz 0ms (cache hit)
+471 http cache @jridgewell/trace-mapping@https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.29.tgz 0ms (cache hit)
+472 http cache @jridgewell/sourcemap-codec@https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz 0ms (cache hit)
+473 http cache @jridgewell/resolve-uri@https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz 0ms (cache hit)
+474 http cache @isaacs/fs-minipass@https://registry.npmjs.org/@isaacs/fs-minipass/-/fs-minipass-4.0.1.tgz 0ms (cache hit)
+475 http cache @jridgewell/gen-mapping@https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.12.tgz 0ms (cache hit)
+476 http cache @img/sharp-win32-x64@https://registry.npmjs.org/@img/sharp-win32-x64/-/sharp-win32-x64-0.34.5.tgz 0ms (cache hit)
+477 http cache @img/colour@https://registry.npmjs.org/@img/colour/-/colour-1.0.0.tgz 0ms (cache hit)
+478 http cache @esbuild/win32-x64@https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.25.8.tgz 0ms (cache hit)
+479 http cache @capsizecss/unpack@https://registry.npmjs.org/@capsizecss/unpack/-/unpack-3.0.1.tgz 0ms (cache hit)
+480 http cache @emnapi/runtime@https://registry.npmjs.org/@emnapi/runtime/-/runtime-1.7.1.tgz 0ms (cache hit)
+481 http cache @babel/types@https://registry.npmjs.org/@babel/types/-/types-7.28.5.tgz 0ms (cache hit)
+482 http cache @babel/parser@https://registry.npmjs.org/@babel/parser/-/parser-7.28.5.tgz 0ms (cache hit)
+483 http cache @babel/helper-validator-identifier@https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.28.5.tgz 0ms (cache hit)
+484 http cache @babel/helper-string-parser@https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.27.1.tgz 0ms (cache hit)
+485 http cache @ampproject/remapping@https://registry.npmjs.org/@ampproject/remapping/-/remapping-2.3.0.tgz 0ms (cache hit)
+486 http cache @astrojs/prism@https://registry.npmjs.org/@astrojs/prism/-/prism-3.3.0.tgz 0ms (cache hit)
+487 http cache @astrojs/internal-helpers@https://registry.npmjs.org/@astrojs/internal-helpers/-/internal-helpers-0.7.5.tgz 0ms (cache hit)
+488 http cache @astrojs/markdown-remark@https://registry.npmjs.org/@astrojs/markdown-remark/-/markdown-remark-6.3.10.tgz 0ms (cache hit)
+489 http cache @astrojs/compiler@https://registry.npmjs.org/@astrojs/compiler/-/compiler-2.13.0.tgz 0ms (cache hit)
+490 http cache kleur@https://registry.npmjs.org/kleur/-/kleur-3.0.3.tgz 0ms (cache hit)
+491 http cache entities@https://registry.npmjs.org/entities/-/entities-4.5.0.tgz 0ms (cache hit)
+492 http cache picomatch@https://registry.npmjs.org/picomatch/-/picomatch-2.3.1.tgz 0ms (cache hit)
+493 http cache mdn-data@https://registry.npmjs.org/mdn-data/-/mdn-data-2.0.28.tgz 0ms (cache hit)
+494 http cache css-tree@https://registry.npmjs.org/css-tree/-/css-tree-2.2.1.tgz 0ms (cache hit)
+495 http cache string-width@https://registry.npmjs.org/string-width/-/string-width-4.2.3.tgz 0ms (cache hit)
+496 http cache strip-ansi@https://registry.npmjs.org/strip-ansi/-/strip-ansi-6.0.1.tgz 0ms (cache hit)
+497 http cache estree-walker@https://registry.npmjs.org/estree-walker/-/estree-walker-2.0.2.tgz 0ms (cache hit)
+498 http cache emoji-regex@https://registry.npmjs.org/emoji-regex/-/emoji-regex-8.0.0.tgz 0ms (cache hit)
+499 http cache ansi-regex@https://registry.npmjs.org/ansi-regex/-/ansi-regex-5.0.1.tgz 1ms (cache hit)
+500 silly tarball no local data for zod-to-ts@https://registry.npmjs.org/zod-to-ts/-/zod-to-ts-1.2.0.tgz. Extracting by manifest.
+501 silly tarball no local data for yoctocolors@https://registry.npmjs.org/yoctocolors/-/yoctocolors-2.1.1.tgz. Extracting by manifest.
+502 http cache @astrojs/telemetry@https://registry.npmjs.org/@astrojs/telemetry/-/telemetry-3.3.0.tgz 0ms (cache hit)
+503 silly tarball no local data for zod-to-json-schema@https://registry.npmjs.org/zod-to-json-schema/-/zod-to-json-schema-3.25.0.tgz. Extracting by manifest.
+504 silly tarball no local data for zod@https://registry.npmjs.org/zod/-/zod-3.25.76.tgz. Extracting by manifest.
+505 silly tarball no local data for zwitch@https://registry.npmjs.org/zwitch/-/zwitch-2.0.4.tgz. Extracting by manifest.
+506 silly tarball no local data for yocto-spinner@https://registry.npmjs.org/yocto-spinner/-/yocto-spinner-0.2.3.tgz. Extracting by manifest.
+507 silly tarball no local data for yargs-parser@https://registry.npmjs.org/yargs-parser/-/yargs-parser-21.1.1.tgz. Extracting by manifest.
+508 silly tarball no local data for yocto-queue@https://registry.npmjs.org/yocto-queue/-/yocto-queue-1.2.1.tgz. Extracting by manifest.
+509 silly tarball no local data for yallist@https://registry.npmjs.org/yallist/-/yallist-5.0.0.tgz. Extracting by manifest.
+510 http cache @shikijs/engine-oniguruma@https://registry.npmjs.org/@shikijs/engine-oniguruma/-/engine-oniguruma-3.19.0.tgz 0ms (cache hit)
+511 silly tarball no local data for wrap-ansi@https://registry.npmjs.org/wrap-ansi/-/wrap-ansi-9.0.0.tgz. Extracting by manifest.
+512 silly tarball no local data for xxhash-wasm@https://registry.npmjs.org/xxhash-wasm/-/xxhash-wasm-1.1.0.tgz. Extracting by manifest.
+513 silly tarball no local data for vitefu@https://registry.npmjs.org/vitefu/-/vitefu-1.1.1.tgz. Extracting by manifest.
+514 silly tarball no local data for which-pm-runs@https://registry.npmjs.org/which-pm-runs/-/which-pm-runs-1.1.0.tgz. Extracting by manifest.
+515 silly tarball no local data for web-namespaces@https://registry.npmjs.org/web-namespaces/-/web-namespaces-2.0.1.tgz. Extracting by manifest.
+516 silly tarball no local data for vite@https://registry.npmjs.org/vite/-/vite-6.4.1.tgz. Extracting by manifest.
+517 silly tarball no local data for vfile-message@https://registry.npmjs.org/vfile-message/-/vfile-message-4.0.2.tgz. Extracting by manifest.
+518 silly tarball no local data for vfile-location@https://registry.npmjs.org/vfile-location/-/vfile-location-5.0.3.tgz. Extracting by manifest.
+519 silly tarball no local data for widest-line@https://registry.npmjs.org/widest-line/-/widest-line-5.0.0.tgz. Extracting by manifest.
+520 silly tarball no local data for unstorage@https://registry.npmjs.org/unstorage/-/unstorage-1.17.3.tgz. Extracting by manifest.
+521 silly tarball no local data for unist-util-visit-parents@https://registry.npmjs.org/unist-util-visit-parents/-/unist-util-visit-parents-6.0.2.tgz. Extracting by manifest.
+522 silly tarball no local data for unist-util-visit@https://registry.npmjs.org/unist-util-visit/-/unist-util-visit-5.0.0.tgz. Extracting by manifest.
+523 silly tarball no local data for unist-util-stringify-position@https://registry.npmjs.org/unist-util-stringify-position/-/unist-util-stringify-position-4.0.0.tgz. Extracting by manifest.
+524 silly tarball no local data for vfile@https://registry.npmjs.org/vfile/-/vfile-6.0.3.tgz. Extracting by manifest.
+525 silly tarball no local data for unist-util-remove-position@https://registry.npmjs.org/unist-util-remove-position/-/unist-util-remove-position-5.0.0.tgz. Extracting by manifest.
+526 silly tarball no local data for unist-util-position@https://registry.npmjs.org/unist-util-position/-/unist-util-position-5.0.0.tgz. Extracting by manifest.
+527 silly tarball no local data for unist-util-visit-children@https://registry.npmjs.org/unist-util-visit-children/-/unist-util-visit-children-3.0.0.tgz. Extracting by manifest.
+528 silly tarball no local data for unist-util-find-after@https://registry.npmjs.org/unist-util-find-after/-/unist-util-find-after-5.0.0.tgz. Extracting by manifest.
+529 silly tarball no local data for unist-util-is@https://registry.npmjs.org/unist-util-is/-/unist-util-is-6.0.0.tgz. Extracting by manifest.
+530 silly tarball no local data for unist-util-modify-children@https://registry.npmjs.org/unist-util-modify-children/-/unist-util-modify-children-4.0.0.tgz. Extracting by manifest.
+531 silly tarball no local data for unicode-trie@https://registry.npmjs.org/unicode-trie/-/unicode-trie-2.0.0.tgz. Extracting by manifest.
+532 silly tarball no local data for unified@https://registry.npmjs.org/unified/-/unified-11.0.5.tgz. Extracting by manifest.
+533 silly tarball no local data for undici-types@https://registry.npmjs.org/undici-types/-/undici-types-7.8.0.tgz. Extracting by manifest.
+534 silly tarball no local data for unifont@https://registry.npmjs.org/unifont/-/unifont-0.6.0.tgz. Extracting by manifest.
+535 silly tarball no local data for uncrypto@https://registry.npmjs.org/uncrypto/-/uncrypto-0.1.3.tgz. Extracting by manifest.
+536 silly tarball no local data for unicode-properties@https://registry.npmjs.org/unicode-properties/-/unicode-properties-1.4.1.tgz. Extracting by manifest.
+537 silly tarball no local data for ultrahtml@https://registry.npmjs.org/ultrahtml/-/ultrahtml-1.6.0.tgz. Extracting by manifest.
+538 silly tarball no local data for typescript@https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz. Extracting by manifest.
+539 silly tarball no local data for ufo@https://registry.npmjs.org/ufo/-/ufo-1.6.1.tgz. Extracting by manifest.
+540 silly tarball no local data for type-fest@https://registry.npmjs.org/type-fest/-/type-fest-4.41.0.tgz. Extracting by manifest.
+541 silly tarball no local data for tslib@https://registry.npmjs.org/tslib/-/tslib-2.8.1.tgz. Extracting by manifest.
+542 silly tarball no local data for tsconfck@https://registry.npmjs.org/tsconfck/-/tsconfck-3.1.6.tgz. Extracting by manifest.
+543 silly tarball no local data for tinyglobby@https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.15.tgz. Extracting by manifest.
+544 silly tarball no local data for trough@https://registry.npmjs.org/trough/-/trough-2.2.0.tgz. Extracting by manifest.
+545 silly tarball no local data for trim-lines@https://registry.npmjs.org/trim-lines/-/trim-lines-3.0.1.tgz. Extracting by manifest.
+546 silly tarball no local data for tiny-inflate@https://registry.npmjs.org/tiny-inflate/-/tiny-inflate-1.0.3.tgz. Extracting by manifest.
+547 silly tarball no local data for tinyexec@https://registry.npmjs.org/tinyexec/-/tinyexec-1.0.2.tgz. Extracting by manifest.
+548 silly tarball no local data for tapable@https://registry.npmjs.org/tapable/-/tapable-2.2.2.tgz. Extracting by manifest.
+549 silly tarball no local data for tar@https://registry.npmjs.org/tar/-/tar-7.4.3.tgz. Extracting by manifest.
+550 silly tarball no local data for tailwindcss@https://registry.npmjs.org/tailwindcss/-/tailwindcss-4.1.11.tgz. Extracting by manifest.
+551 silly tarball no local data for space-separated-tokens@https://registry.npmjs.org/space-separated-tokens/-/space-separated-tokens-2.0.2.tgz. Extracting by manifest.
+552 silly tarball no local data for svgo@https://registry.npmjs.org/svgo/-/svgo-4.0.0.tgz. Extracting by manifest.
+553 silly tarball no local data for strip-ansi@https://registry.npmjs.org/strip-ansi/-/strip-ansi-7.1.0.tgz. Extracting by manifest.
+554 silly tarball no local data for source-map-js@https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.1.tgz. Extracting by manifest.
+555 silly tarball no local data for smol-toml@https://registry.npmjs.org/smol-toml/-/smol-toml-1.5.2.tgz. Extracting by manifest.
+556 silly tarball no local data for string-width@https://registry.npmjs.org/string-width/-/string-width-7.2.0.tgz. Extracting by manifest.
+557 silly tarball no local data for stringify-entities@https://registry.npmjs.org/stringify-entities/-/stringify-entities-4.0.4.tgz. Extracting by manifest.
+558 silly tarball no local data for sisteransi@https://registry.npmjs.org/sisteransi/-/sisteransi-1.0.5.tgz. Extracting by manifest.
+559 silly tarball no local data for shiki@https://registry.npmjs.org/shiki/-/shiki-3.19.0.tgz. Extracting by manifest.
+560 silly tarball no local data for sharp@https://registry.npmjs.org/sharp/-/sharp-0.34.5.tgz. Extracting by manifest.
+561 silly tarball no local data for sax@https://registry.npmjs.org/sax/-/sax-1.4.3.tgz. Extracting by manifest.
+562 silly tarball no local data for semver@https://registry.npmjs.org/semver/-/semver-7.7.3.tgz. Extracting by manifest.
+563 silly tarball no local data for rollup@https://registry.npmjs.org/rollup/-/rollup-4.45.1.tgz. Extracting by manifest.
+564 silly tarball no local data for retext-stringify@https://registry.npmjs.org/retext-stringify/-/retext-stringify-4.0.0.tgz. Extracting by manifest.
+565 silly tarball no local data for retext-latin@https://registry.npmjs.org/retext-latin/-/retext-latin-4.0.0.tgz. Extracting by manifest.
+566 silly tarball no local data for retext@https://registry.npmjs.org/retext/-/retext-9.0.0.tgz. Extracting by manifest.
+567 silly tarball no local data for retext-smartypants@https://registry.npmjs.org/retext-smartypants/-/retext-smartypants-6.2.0.tgz. Extracting by manifest.
+568 silly tarball no local data for remark-smartypants@https://registry.npmjs.org/remark-smartypants/-/remark-smartypants-3.0.2.tgz. Extracting by manifest.
+569 silly tarball no local data for remark-stringify@https://registry.npmjs.org/remark-stringify/-/remark-stringify-11.0.0.tgz. Extracting by manifest.
+570 silly tarball no local data for restructure@https://registry.npmjs.org/restructure/-/restructure-3.0.2.tgz. Extracting by manifest.
+571 silly tarball no local data for remark-rehype@https://registry.npmjs.org/remark-rehype/-/remark-rehype-11.1.2.tgz. Extracting by manifest.
+572 silly tarball no local data for remark-parse@https://registry.npmjs.org/remark-parse/-/remark-parse-11.0.0.tgz. Extracting by manifest.
+573 silly tarball no local data for remark-gfm@https://registry.npmjs.org/remark-gfm/-/remark-gfm-4.0.1.tgz. Extracting by manifest.
+574 silly tarball no local data for rehype-raw@https://registry.npmjs.org/rehype-raw/-/rehype-raw-7.0.0.tgz. Extracting by manifest.
+575 silly tarball no local data for rehype-stringify@https://registry.npmjs.org/rehype-stringify/-/rehype-stringify-10.0.1.tgz. Extracting by manifest.
+576 silly tarball no local data for rehype@https://registry.npmjs.org/rehype/-/rehype-13.0.2.tgz. Extracting by manifest.
+577 silly tarball no local data for rehype-parse@https://registry.npmjs.org/rehype-parse/-/rehype-parse-9.0.1.tgz. Extracting by manifest.
+578 silly tarball no local data for regex-utilities@https://registry.npmjs.org/regex-utilities/-/regex-utilities-2.3.0.tgz. Extracting by manifest.
+579 silly tarball no local data for regex-recursion@https://registry.npmjs.org/regex-recursion/-/regex-recursion-6.0.2.tgz. Extracting by manifest.
+580 silly tarball no local data for regex@https://registry.npmjs.org/regex/-/regex-6.1.0.tgz. Extracting by manifest.
+581 silly tarball no local data for radix3@https://registry.npmjs.org/radix3/-/radix3-1.1.2.tgz. Extracting by manifest.
+582 silly tarball no local data for property-information@https://registry.npmjs.org/property-information/-/property-information-7.1.0.tgz. Extracting by manifest.
+583 silly tarball no local data for prompts@https://registry.npmjs.org/prompts/-/prompts-2.4.2.tgz. Extracting by manifest.
+584 silly tarball no local data for readdirp@https://registry.npmjs.org/readdirp/-/readdirp-4.1.2.tgz. Extracting by manifest.
+585 silly tarball no local data for prismjs@https://registry.npmjs.org/prismjs/-/prismjs-1.30.0.tgz. Extracting by manifest.
+586 silly tarball no local data for picomatch@https://registry.npmjs.org/picomatch/-/picomatch-4.0.3.tgz. Extracting by manifest.
+587 silly tarball no local data for postcss@https://registry.npmjs.org/postcss/-/postcss-8.5.6.tgz. Extracting by manifest.
+588 silly tarball no local data for picocolors@https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz. Extracting by manifest.
+589 silly tarball no local data for piccolore@https://registry.npmjs.org/piccolore/-/piccolore-0.1.3.tgz. Extracting by manifest.
+590 silly tarball no local data for parse5@https://registry.npmjs.org/parse5/-/parse5-7.3.0.tgz. Extracting by manifest.
+591 silly tarball no local data for parse-latin@https://registry.npmjs.org/parse-latin/-/parse-latin-7.0.0.tgz. Extracting by manifest.
+592 silly tarball no local data for pako@https://registry.npmjs.org/pako/-/pako-0.2.9.tgz. Extracting by manifest.
+593 silly tarball no local data for package-manager-detector@https://registry.npmjs.org/package-manager-detector/-/package-manager-detector-1.6.0.tgz. Extracting by manifest.
+594 silly tarball no local data for p-timeout@https://registry.npmjs.org/p-timeout/-/p-timeout-6.1.4.tgz. Extracting by manifest.
+595 silly tarball no local data for oniguruma-to-es@https://registry.npmjs.org/oniguruma-to-es/-/oniguruma-to-es-4.3.4.tgz. Extracting by manifest.
+596 silly tarball no local data for p-limit@https://registry.npmjs.org/p-limit/-/p-limit-6.2.0.tgz. Extracting by manifest.
+597 silly tarball no local data for oniguruma-parser@https://registry.npmjs.org/oniguruma-parser/-/oniguruma-parser-0.12.1.tgz. Extracting by manifest.
+598 silly tarball no local data for p-queue@https://registry.npmjs.org/p-queue/-/p-queue-8.1.1.tgz. Extracting by manifest.
+599 silly tarball no local data for ohash@https://registry.npmjs.org/ohash/-/ohash-2.0.11.tgz. Extracting by manifest.
+600 silly tarball no local data for nth-check@https://registry.npmjs.org/nth-check/-/nth-check-2.1.1.tgz. Extracting by manifest.
+601 silly tarball no local data for ofetch@https://registry.npmjs.org/ofetch/-/ofetch-1.5.1.tgz. Extracting by manifest.
+602 silly tarball no local data for normalize-path@https://registry.npmjs.org/normalize-path/-/normalize-path-3.0.0.tgz. Extracting by manifest.
+603 silly tarball no local data for nlcst-to-string@https://registry.npmjs.org/nlcst-to-string/-/nlcst-to-string-4.0.0.tgz. Extracting by manifest.
+604 silly tarball no local data for node-fetch-native@https://registry.npmjs.org/node-fetch-native/-/node-fetch-native-1.6.7.tgz. Extracting by manifest.
+605 silly tarball no local data for neotraverse@https://registry.npmjs.org/neotraverse/-/neotraverse-0.6.18.tgz. Extracting by manifest.
+606 silly tarball no local data for node-mock-http@https://registry.npmjs.org/node-mock-http/-/node-mock-http-1.0.4.tgz. Extracting by manifest.
+607 silly tarball no local data for ms@https://registry.npmjs.org/ms/-/ms-2.1.3.tgz. Extracting by manifest.
+608 silly tarball no local data for nanoid@https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz. Extracting by manifest.
+609 silly tarball no local data for minipass@https://registry.npmjs.org/minipass/-/minipass-7.1.2.tgz. Extracting by manifest.
+610 silly tarball no local data for minizlib@https://registry.npmjs.org/minizlib/-/minizlib-3.0.2.tgz. Extracting by manifest.
+611 silly tarball no local data for micromark-util-symbol@https://registry.npmjs.org/micromark-util-symbol/-/micromark-util-symbol-2.0.1.tgz. Extracting by manifest.
+612 silly tarball no local data for micromark-util-types@https://registry.npmjs.org/micromark-util-types/-/micromark-util-types-2.0.2.tgz. Extracting by manifest.
+613 silly tarball no local data for micromark-util-sanitize-uri@https://registry.npmjs.org/micromark-util-sanitize-uri/-/micromark-util-sanitize-uri-2.0.1.tgz. Extracting by manifest.
+614 silly tarball no local data for micromark-util-subtokenize@https://registry.npmjs.org/micromark-util-subtokenize/-/micromark-util-subtokenize-2.1.0.tgz. Extracting by manifest.
+615 silly tarball no local data for micromark-util-resolve-all@https://registry.npmjs.org/micromark-util-resolve-all/-/micromark-util-resolve-all-2.0.1.tgz. Extracting by manifest.
+616 silly tarball no local data for mkdirp@https://registry.npmjs.org/mkdirp/-/mkdirp-3.0.1.tgz. Extracting by manifest.
+617 silly tarball no local data for micromark-util-html-tag-name@https://registry.npmjs.org/micromark-util-html-tag-name/-/micromark-util-html-tag-name-2.0.1.tgz. Extracting by manifest.
+618 silly tarball no local data for micromark-util-normalize-identifier@https://registry.npmjs.org/micromark-util-normalize-identifier/-/micromark-util-normalize-identifier-2.0.1.tgz. Extracting by manifest.
+619 silly tarball no local data for micromark-util-encode@https://registry.npmjs.org/micromark-util-encode/-/micromark-util-encode-2.0.1.tgz. Extracting by manifest.
+620 silly tarball no local data for micromark-util-decode-string@https://registry.npmjs.org/micromark-util-decode-string/-/micromark-util-decode-string-2.0.1.tgz. Extracting by manifest.
+621 silly tarball no local data for micromark-util-decode-numeric-character-reference@https://registry.npmjs.org/micromark-util-decode-numeric-character-reference/-/micromark-util-decode-numeric-character-reference-2.0.2.tgz. Extracting by manifest.
+622 silly tarball no local data for micromark-util-classify-character@https://registry.npmjs.org/micromark-util-classify-character/-/micromark-util-classify-character-2.0.1.tgz. Extracting by manifest.
+623 silly tarball no local data for micromark-util-combine-extensions@https://registry.npmjs.org/micromark-util-combine-extensions/-/micromark-util-combine-extensions-2.0.1.tgz. Extracting by manifest.
+624 silly tarball no local data for micromark-util-chunked@https://registry.npmjs.org/micromark-util-chunked/-/micromark-util-chunked-2.0.1.tgz. Extracting by manifest.
+625 silly tarball no local data for micromark-util-character@https://registry.npmjs.org/micromark-util-character/-/micromark-util-character-2.1.1.tgz. Extracting by manifest.
+626 silly tarball no local data for mrmime@https://registry.npmjs.org/mrmime/-/mrmime-2.0.1.tgz. Extracting by manifest.
+627 silly tarball no local data for micromark-factory-title@https://registry.npmjs.org/micromark-factory-title/-/micromark-factory-title-2.0.1.tgz. Extracting by manifest.
+628 silly tarball no local data for micromark-factory-whitespace@https://registry.npmjs.org/micromark-factory-whitespace/-/micromark-factory-whitespace-2.0.1.tgz. Extracting by manifest.
+629 silly tarball no local data for micromark-factory-space@https://registry.npmjs.org/micromark-factory-space/-/micromark-factory-space-2.0.1.tgz. Extracting by manifest.
+630 silly tarball no local data for micromark-extension-gfm-task-list-item@https://registry.npmjs.org/micromark-extension-gfm-task-list-item/-/micromark-extension-gfm-task-list-item-2.1.0.tgz. Extracting by manifest.
+631 silly tarball no local data for micromark-factory-destination@https://registry.npmjs.org/micromark-factory-destination/-/micromark-factory-destination-2.0.1.tgz. Extracting by manifest.
+632 silly tarball no local data for micromark-extension-gfm-tagfilter@https://registry.npmjs.org/micromark-extension-gfm-tagfilter/-/micromark-extension-gfm-tagfilter-2.0.0.tgz. Extracting by manifest.
+633 silly tarball no local data for micromark-factory-label@https://registry.npmjs.org/micromark-factory-label/-/micromark-factory-label-2.0.1.tgz. Extracting by manifest.
+634 silly tarball no local data for micromark-extension-gfm-table@https://registry.npmjs.org/micromark-extension-gfm-table/-/micromark-extension-gfm-table-2.1.1.tgz. Extracting by manifest.
+635 silly tarball no local data for micromark-extension-gfm-strikethrough@https://registry.npmjs.org/micromark-extension-gfm-strikethrough/-/micromark-extension-gfm-strikethrough-2.1.0.tgz. Extracting by manifest.
+636 silly tarball no local data for micromark-extension-gfm-footnote@https://registry.npmjs.org/micromark-extension-gfm-footnote/-/micromark-extension-gfm-footnote-2.1.0.tgz. Extracting by manifest.
+637 silly tarball no local data for micromark-extension-gfm-autolink-literal@https://registry.npmjs.org/micromark-extension-gfm-autolink-literal/-/micromark-extension-gfm-autolink-literal-2.1.0.tgz. Extracting by manifest.
+638 silly tarball no local data for micromark-extension-gfm@https://registry.npmjs.org/micromark-extension-gfm/-/micromark-extension-gfm-3.0.0.tgz. Extracting by manifest.
+639 silly tarball no local data for micromark-core-commonmark@https://registry.npmjs.org/micromark-core-commonmark/-/micromark-core-commonmark-2.0.3.tgz. Extracting by manifest.
+640 silly tarball no local data for micromark@https://registry.npmjs.org/micromark/-/micromark-4.0.2.tgz. Extracting by manifest.
+641 silly tarball no local data for mdast-util-to-string@https://registry.npmjs.org/mdast-util-to-string/-/mdast-util-to-string-4.0.0.tgz. Extracting by manifest.
+642 silly tarball no local data for mdast-util-to-markdown@https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-2.1.2.tgz. Extracting by manifest.
+643 silly tarball no local data for mdn-data@https://registry.npmjs.org/mdn-data/-/mdn-data-2.12.2.tgz. Extracting by manifest.
+644 silly tarball no local data for mdast-util-phrasing@https://registry.npmjs.org/mdast-util-phrasing/-/mdast-util-phrasing-4.1.0.tgz. Extracting by manifest.
+645 silly tarball no local data for mdast-util-gfm-task-list-item@https://registry.npmjs.org/mdast-util-gfm-task-list-item/-/mdast-util-gfm-task-list-item-2.0.0.tgz. Extracting by manifest.
+646 silly tarball no local data for mdast-util-to-hast@https://registry.npmjs.org/mdast-util-to-hast/-/mdast-util-to-hast-13.2.1.tgz. Extracting by manifest.
+647 silly tarball no local data for mdast-util-gfm-table@https://registry.npmjs.org/mdast-util-gfm-table/-/mdast-util-gfm-table-2.0.0.tgz. Extracting by manifest.
+648 silly tarball no local data for mdast-util-gfm-footnote@https://registry.npmjs.org/mdast-util-gfm-footnote/-/mdast-util-gfm-footnote-2.1.0.tgz. Extracting by manifest.
+649 silly tarball no local data for mdast-util-gfm-autolink-literal@https://registry.npmjs.org/mdast-util-gfm-autolink-literal/-/mdast-util-gfm-autolink-literal-2.0.1.tgz. Extracting by manifest.
+650 silly tarball no local data for mdast-util-gfm-strikethrough@https://registry.npmjs.org/mdast-util-gfm-strikethrough/-/mdast-util-gfm-strikethrough-2.0.0.tgz. Extracting by manifest.
+651 silly tarball no local data for mdast-util-from-markdown@https://registry.npmjs.org/mdast-util-from-markdown/-/mdast-util-from-markdown-2.0.2.tgz. Extracting by manifest.
+652 silly tarball no local data for mdast-util-gfm@https://registry.npmjs.org/mdast-util-gfm/-/mdast-util-gfm-3.1.0.tgz. Extracting by manifest.
+653 silly tarball no local data for mdast-util-find-and-replace@https://registry.npmjs.org/mdast-util-find-and-replace/-/mdast-util-find-and-replace-3.0.2.tgz. Extracting by manifest.
+654 silly tarball no local data for mdast-util-definitions@https://registry.npmjs.org/mdast-util-definitions/-/mdast-util-definitions-6.0.0.tgz. Extracting by manifest.
+655 silly tarball no local data for magic-string@https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz. Extracting by manifest.
+656 silly tarball no local data for markdown-table@https://registry.npmjs.org/markdown-table/-/markdown-table-3.0.4.tgz. Extracting by manifest.
+657 silly tarball no local data for magicast@https://registry.npmjs.org/magicast/-/magicast-0.5.1.tgz. Extracting by manifest.
+658 silly tarball no local data for lru-cache@https://registry.npmjs.org/lru-cache/-/lru-cache-10.4.3.tgz. Extracting by manifest.
+659 silly tarball no local data for longest-streak@https://registry.npmjs.org/longest-streak/-/longest-streak-3.1.0.tgz. Extracting by manifest.
+660 silly tarball no local data for lightningcss@https://registry.npmjs.org/lightningcss/-/lightningcss-1.30.1.tgz. Extracting by manifest.
+661 silly tarball no local data for js-yaml@https://registry.npmjs.org/js-yaml/-/js-yaml-4.1.1.tgz. Extracting by manifest.
+662 silly tarball no local data for jiti@https://registry.npmjs.org/jiti/-/jiti-2.5.1.tgz. Extracting by manifest.
+663 silly tarball no local data for lightningcss-win32-x64-msvc@https://registry.npmjs.org/lightningcss-win32-x64-msvc/-/lightningcss-win32-x64-msvc-1.30.1.tgz. Extracting by manifest.
+664 silly tarball no local data for is-wsl@https://registry.npmjs.org/is-wsl/-/is-wsl-3.1.0.tgz. Extracting by manifest.
+665 silly tarball no local data for is-plain-obj@https://registry.npmjs.org/is-plain-obj/-/is-plain-obj-4.1.0.tgz. Extracting by manifest.
+666 silly tarball no local data for is-inside-container@https://registry.npmjs.org/is-inside-container/-/is-inside-container-1.0.0.tgz. Extracting by manifest.
+667 silly tarball no local data for iron-webcrypto@https://registry.npmjs.org/iron-webcrypto/-/iron-webcrypto-1.2.1.tgz. Extracting by manifest.
+668 silly tarball no local data for is-fullwidth-code-point@https://registry.npmjs.org/is-fullwidth-code-point/-/is-fullwidth-code-point-3.0.0.tgz. Extracting by manifest.
+669 silly tarball no local data for is-docker@https://registry.npmjs.org/is-docker/-/is-docker-3.0.0.tgz. Extracting by manifest.
+670 silly tarball no local data for http-cache-semantics@https://registry.npmjs.org/http-cache-semantics/-/http-cache-semantics-4.2.0.tgz. Extracting by manifest.
+671 silly tarball no local data for import-meta-resolve@https://registry.npmjs.org/import-meta-resolve/-/import-meta-resolve-4.2.0.tgz. Extracting by manifest.
+672 silly tarball no local data for html-void-elements@https://registry.npmjs.org/html-void-elements/-/html-void-elements-3.0.0.tgz. Extracting by manifest.
+673 silly tarball no local data for hastscript@https://registry.npmjs.org/hastscript/-/hastscript-9.0.1.tgz. Extracting by manifest.
+674 silly tarball no local data for html-escaper@https://registry.npmjs.org/html-escaper/-/html-escaper-3.0.3.tgz. Extracting by manifest.
+675 silly tarball no local data for hast-util-whitespace@https://registry.npmjs.org/hast-util-whitespace/-/hast-util-whitespace-3.0.0.tgz. Extracting by manifest.
+676 silly tarball no local data for hast-util-to-parse5@https://registry.npmjs.org/hast-util-to-parse5/-/hast-util-to-parse5-8.0.1.tgz. Extracting by manifest.
+677 silly tarball no local data for hast-util-to-text@https://registry.npmjs.org/hast-util-to-text/-/hast-util-to-text-4.0.2.tgz. Extracting by manifest.
+678 silly tarball no local data for hast-util-parse-selector@https://registry.npmjs.org/hast-util-parse-selector/-/hast-util-parse-selector-4.0.0.tgz. Extracting by manifest.
+679 silly tarball no local data for hast-util-raw@https://registry.npmjs.org/hast-util-raw/-/hast-util-raw-9.1.0.tgz. Extracting by manifest.
+680 silly tarball no local data for hast-util-to-html@https://registry.npmjs.org/hast-util-to-html/-/hast-util-to-html-9.0.5.tgz. Extracting by manifest.
+681 silly tarball no local data for hast-util-is-element@https://registry.npmjs.org/hast-util-is-element/-/hast-util-is-element-3.0.0.tgz. Extracting by manifest.
+682 silly tarball no local data for hast-util-from-parse5@https://registry.npmjs.org/hast-util-from-parse5/-/hast-util-from-parse5-8.0.3.tgz. Extracting by manifest.
+683 silly tarball no local data for hast-util-from-html@https://registry.npmjs.org/hast-util-from-html/-/hast-util-from-html-2.0.3.tgz. Extracting by manifest.
+684 silly tarball no local data for h3@https://registry.npmjs.org/h3/-/h3-1.15.4.tgz. Extracting by manifest.
+685 silly tarball no local data for graceful-fs@https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.11.tgz. Extracting by manifest.
+686 silly tarball no local data for fontkit@https://registry.npmjs.org/fontkit/-/fontkit-2.0.4.tgz. Extracting by manifest.
+687 silly tarball no local data for github-slugger@https://registry.npmjs.org/github-slugger/-/github-slugger-2.0.0.tgz. Extracting by manifest.
+688 silly tarball no local data for fontace@https://registry.npmjs.org/fontace/-/fontace-0.3.1.tgz. Extracting by manifest.
+689 silly tarball no local data for get-east-asian-width@https://registry.npmjs.org/get-east-asian-width/-/get-east-asian-width-1.3.0.tgz. Extracting by manifest.
+690 silly tarball no local data for flattie@https://registry.npmjs.org/flattie/-/flattie-1.1.1.tgz. Extracting by manifest.
+691 silly tarball no local data for fdir@https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz. Extracting by manifest.
+692 silly tarball no local data for extend@https://registry.npmjs.org/extend/-/extend-3.0.2.tgz. Extracting by manifest.
+693 silly tarball no local data for fast-deep-equal@https://registry.npmjs.org/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz. Extracting by manifest.
+694 silly tarball no local data for eventemitter3@https://registry.npmjs.org/eventemitter3/-/eventemitter3-5.0.1.tgz. Extracting by manifest.
+695 silly tarball no local data for estree-walker@https://registry.npmjs.org/estree-walker/-/estree-walker-3.0.3.tgz. Extracting by manifest.
+696 silly tarball no local data for es-module-lexer@https://registry.npmjs.org/es-module-lexer/-/es-module-lexer-1.7.0.tgz. Extracting by manifest.
+697 silly tarball no local data for escape-string-regexp@https://registry.npmjs.org/escape-string-regexp/-/escape-string-regexp-5.0.0.tgz. Extracting by manifest.
+698 silly tarball no local data for esbuild@https://registry.npmjs.org/esbuild/-/esbuild-0.25.8.tgz. Extracting by manifest.
+699 silly tarball no local data for entities@https://registry.npmjs.org/entities/-/entities-6.0.1.tgz. Extracting by manifest.
+700 silly tarball no local data for emoji-regex@https://registry.npmjs.org/emoji-regex/-/emoji-regex-10.4.0.tgz. Extracting by manifest.
+701 silly tarball no local data for enhanced-resolve@https://registry.npmjs.org/enhanced-resolve/-/enhanced-resolve-5.18.2.tgz. Extracting by manifest.
+702 silly tarball no local data for dset@https://registry.npmjs.org/dset/-/dset-3.1.4.tgz. Extracting by manifest.
+703 silly tarball no local data for domelementtype@https://registry.npmjs.org/domelementtype/-/domelementtype-2.3.0.tgz. Extracting by manifest.
+704 silly tarball no local data for domhandler@https://registry.npmjs.org/domhandler/-/domhandler-5.0.3.tgz. Extracting by manifest.
+705 silly tarball no local data for domutils@https://registry.npmjs.org/domutils/-/domutils-3.2.2.tgz. Extracting by manifest.
+706 silly tarball no local data for dfa@https://registry.npmjs.org/dfa/-/dfa-1.2.0.tgz. Extracting by manifest.
+707 silly tarball no local data for dlv@https://registry.npmjs.org/dlv/-/dlv-1.1.3.tgz. Extracting by manifest.
+708 silly tarball no local data for dom-serializer@https://registry.npmjs.org/dom-serializer/-/dom-serializer-2.0.0.tgz. Extracting by manifest.
+709 silly tarball no local data for diff@https://registry.npmjs.org/diff/-/diff-5.2.0.tgz. Extracting by manifest.
+710 silly tarball no local data for devalue@https://registry.npmjs.org/devalue/-/devalue-5.6.1.tgz. Extracting by manifest.
+711 silly tarball no local data for devlop@https://registry.npmjs.org/devlop/-/devlop-1.1.0.tgz. Extracting by manifest.
+712 silly tarball no local data for deterministic-object-hash@https://registry.npmjs.org/deterministic-object-hash/-/deterministic-object-hash-2.0.2.tgz. Extracting by manifest.
+713 silly tarball no local data for detect-libc@https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz. Extracting by manifest.
+714 silly tarball no local data for dequal@https://registry.npmjs.org/dequal/-/dequal-2.0.3.tgz. Extracting by manifest.
+715 silly tarball no local data for destr@https://registry.npmjs.org/destr/-/destr-2.0.5.tgz. Extracting by manifest.
+716 silly tarball no local data for defu@https://registry.npmjs.org/defu/-/defu-6.1.4.tgz. Extracting by manifest.
+717 silly tarball no local data for csso@https://registry.npmjs.org/csso/-/csso-5.0.5.tgz. Extracting by manifest.
+718 silly tarball no local data for debug@https://registry.npmjs.org/debug/-/debug-4.4.3.tgz. Extracting by manifest.
+719 silly tarball no local data for decode-named-character-reference@https://registry.npmjs.org/decode-named-character-reference/-/decode-named-character-reference-1.2.0.tgz. Extracting by manifest.
+720 silly tarball no local data for css-what@https://registry.npmjs.org/css-what/-/css-what-6.2.2.tgz. Extracting by manifest.
+721 silly tarball no local data for css-tree@https://registry.npmjs.org/css-tree/-/css-tree-3.1.0.tgz. Extracting by manifest.
+722 silly tarball no local data for cssesc@https://registry.npmjs.org/cssesc/-/cssesc-3.0.0.tgz. Extracting by manifest.
+723 silly tarball no local data for css-select@https://registry.npmjs.org/css-select/-/css-select-5.2.2.tgz. Extracting by manifest.
+724 silly tarball no local data for cookie-es@https://registry.npmjs.org/cookie-es/-/cookie-es-1.2.2.tgz. Extracting by manifest.
+725 silly tarball no local data for crossws@https://registry.npmjs.org/crossws/-/crossws-0.3.5.tgz. Extracting by manifest.
+726 silly tarball no local data for cookie@https://registry.npmjs.org/cookie/-/cookie-1.0.2.tgz. Extracting by manifest.
+727 silly tarball no local data for commander@https://registry.npmjs.org/commander/-/commander-11.1.0.tgz. Extracting by manifest.
+728 silly tarball no local data for common-ancestor-path@https://registry.npmjs.org/common-ancestor-path/-/common-ancestor-path-1.0.1.tgz. Extracting by manifest.
+729 silly tarball no local data for comma-separated-tokens@https://registry.npmjs.org/comma-separated-tokens/-/comma-separated-tokens-2.0.3.tgz. Extracting by manifest.
+730 silly tarball no local data for clsx@https://registry.npmjs.org/clsx/-/clsx-2.1.1.tgz. Extracting by manifest.
+731 silly tarball no local data for clone@https://registry.npmjs.org/clone/-/clone-2.1.2.tgz. Extracting by manifest.
+732 silly tarball no local data for ci-info@https://registry.npmjs.org/ci-info/-/ci-info-4.3.1.tgz. Extracting by manifest.
+733 silly tarball no local data for cli-boxes@https://registry.npmjs.org/cli-boxes/-/cli-boxes-3.0.0.tgz. Extracting by manifest.
+734 silly tarball no local data for character-entities-legacy@https://registry.npmjs.org/character-entities-legacy/-/character-entities-legacy-3.0.0.tgz. Extracting by manifest.
+735 silly tarball no local data for chokidar@https://registry.npmjs.org/chokidar/-/chokidar-4.0.3.tgz. Extracting by manifest.
+736 silly tarball no local data for chownr@https://registry.npmjs.org/chownr/-/chownr-3.0.0.tgz. Extracting by manifest.
+737 silly tarball no local data for character-entities-html4@https://registry.npmjs.org/character-entities-html4/-/character-entities-html4-2.1.0.tgz. Extracting by manifest.
+738 silly tarball no local data for character-entities@https://registry.npmjs.org/character-entities/-/character-entities-2.0.2.tgz. Extracting by manifest.
+739 silly tarball no local data for ccount@https://registry.npmjs.org/ccount/-/ccount-2.0.1.tgz. Extracting by manifest.
+740 silly tarball no local data for chalk@https://registry.npmjs.org/chalk/-/chalk-5.4.1.tgz. Extracting by manifest.
+741 silly tarball no local data for camelcase@https://registry.npmjs.org/camelcase/-/camelcase-8.0.0.tgz. Extracting by manifest.
+742 silly tarball no local data for boxen@https://registry.npmjs.org/boxen/-/boxen-8.0.1.tgz. Extracting by manifest.
+743 silly tarball no local data for brotli@https://registry.npmjs.org/brotli/-/brotli-1.3.3.tgz. Extracting by manifest.
+744 silly tarball no local data for boolbase@https://registry.npmjs.org/boolbase/-/boolbase-1.0.0.tgz. Extracting by manifest.
+745 silly tarball no local data for base-64@https://registry.npmjs.org/base-64/-/base-64-1.0.0.tgz. Extracting by manifest.
+746 silly tarball no local data for bail@https://registry.npmjs.org/bail/-/bail-2.0.2.tgz. Extracting by manifest.
+747 silly tarball no local data for base64-js@https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz. Extracting by manifest.
+748 silly tarball no local data for astro@https://registry.npmjs.org/astro/-/astro-5.16.5.tgz. Extracting by manifest.
+749 silly tarball no local data for axobject-query@https://registry.npmjs.org/axobject-query/-/axobject-query-4.1.0.tgz. Extracting by manifest.
+750 silly tarball no local data for aria-query@https://registry.npmjs.org/aria-query/-/aria-query-5.3.2.tgz. Extracting by manifest.
+751 silly tarball no local data for anymatch@https://registry.npmjs.org/anymatch/-/anymatch-3.1.3.tgz. Extracting by manifest.
+752 silly tarball no local data for array-iterate@https://registry.npmjs.org/array-iterate/-/array-iterate-2.0.1.tgz. Extracting by manifest.
+753 silly tarball no local data for argparse@https://registry.npmjs.org/argparse/-/argparse-2.0.1.tgz. Extracting by manifest.
+754 silly tarball no local data for ansi-styles@https://registry.npmjs.org/ansi-styles/-/ansi-styles-6.2.1.tgz. Extracting by manifest.
+755 silly tarball no local data for ansi-regex@https://registry.npmjs.org/ansi-regex/-/ansi-regex-6.1.0.tgz. Extracting by manifest.
+756 silly tarball no local data for ansi-align@https://registry.npmjs.org/ansi-align/-/ansi-align-3.0.1.tgz. Extracting by manifest.
+757 silly tarball no local data for acorn@https://registry.npmjs.org/acorn/-/acorn-8.15.0.tgz. Extracting by manifest.
+758 silly tarball no local data for @ungap/structured-clone@https://registry.npmjs.org/@ungap/structured-clone/-/structured-clone-1.3.0.tgz. Extracting by manifest.
+759 silly tarball no local data for @types/unist@https://registry.npmjs.org/@types/unist/-/unist-3.0.3.tgz. Extracting by manifest.
+760 silly tarball no local data for @types/node@https://registry.npmjs.org/@types/node/-/node-24.1.0.tgz. Extracting by manifest.
+761 silly tarball no local data for @types/nlcst@https://registry.npmjs.org/@types/nlcst/-/nlcst-2.0.3.tgz. Extracting by manifest.
+762 silly tarball no local data for @types/ms@https://registry.npmjs.org/@types/ms/-/ms-2.1.0.tgz. Extracting by manifest.
+763 silly tarball no local data for @types/mdast@https://registry.npmjs.org/@types/mdast/-/mdast-4.0.4.tgz. Extracting by manifest.
+764 silly tarball no local data for @types/hast@https://registry.npmjs.org/@types/hast/-/hast-3.0.4.tgz. Extracting by manifest.
+765 silly tarball no local data for @types/estree@https://registry.npmjs.org/@types/estree/-/estree-1.0.8.tgz. Extracting by manifest.
+766 silly tarball no local data for @types/debug@https://registry.npmjs.org/@types/debug/-/debug-4.1.12.tgz. Extracting by manifest.
+767 silly tarball no local data for @types/fontkit@https://registry.npmjs.org/@types/fontkit/-/fontkit-2.0.8.tgz. Extracting by manifest.
+768 silly tarball no local data for @tailwindcss/vite@https://registry.npmjs.org/@tailwindcss/vite/-/vite-4.1.11.tgz. Extracting by manifest.
+769 silly tarball no local data for @swc/helpers@https://registry.npmjs.org/@swc/helpers/-/helpers-0.5.17.tgz. Extracting by manifest.
+770 silly tarball no local data for @shikijs/vscode-textmate@https://registry.npmjs.org/@shikijs/vscode-textmate/-/vscode-textmate-10.0.2.tgz. Extracting by manifest.
+771 silly tarball no local data for @tailwindcss/oxide-win32-x64-msvc@https://registry.npmjs.org/@tailwindcss/oxide-win32-x64-msvc/-/oxide-win32-x64-msvc-4.1.11.tgz. Extracting by manifest.
+772 silly tarball no local data for @tailwindcss/oxide@https://registry.npmjs.org/@tailwindcss/oxide/-/oxide-4.1.11.tgz. Extracting by manifest.
+773 silly tarball no local data for @tailwindcss/node@https://registry.npmjs.org/@tailwindcss/node/-/node-4.1.11.tgz. Extracting by manifest.
+774 silly tarball no local data for @shikijs/types@https://registry.npmjs.org/@shikijs/types/-/types-3.19.0.tgz. Extracting by manifest.
+775 silly tarball no local data for @shikijs/themes@https://registry.npmjs.org/@shikijs/themes/-/themes-3.19.0.tgz. Extracting by manifest.
+776 silly tarball no local data for @shikijs/langs@https://registry.npmjs.org/@shikijs/langs/-/langs-3.19.0.tgz. Extracting by manifest.
+777 silly tarball no local data for @shikijs/core@https://registry.npmjs.org/@shikijs/core/-/core-3.19.0.tgz. Extracting by manifest.
+778 silly tarball no local data for @shikijs/engine-javascript@https://registry.npmjs.org/@shikijs/engine-javascript/-/engine-javascript-3.19.0.tgz. Extracting by manifest.
+779 silly tarball no local data for @rollup/rollup-win32-x64-msvc@https://registry.npmjs.org/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.45.1.tgz. Extracting by manifest.
+780 silly tarball no local data for @rollup/pluginutils@https://registry.npmjs.org/@rollup/pluginutils/-/pluginutils-5.3.0.tgz. Extracting by manifest.
+781 silly tarball no local data for @oslojs/encoding@https://registry.npmjs.org/@oslojs/encoding/-/encoding-1.1.0.tgz. Extracting by manifest.
+782 silly tarball no local data for @jridgewell/trace-mapping@https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.29.tgz. Extracting by manifest.
+783 silly tarball no local data for @jridgewell/sourcemap-codec@https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz. Extracting by manifest.
+784 silly tarball no local data for @jridgewell/resolve-uri@https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz. Extracting by manifest.
+785 silly tarball no local data for @isaacs/fs-minipass@https://registry.npmjs.org/@isaacs/fs-minipass/-/fs-minipass-4.0.1.tgz. Extracting by manifest.
+786 silly tarball no local data for @jridgewell/gen-mapping@https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.12.tgz. Extracting by manifest.
+787 silly tarball no local data for @img/sharp-win32-x64@https://registry.npmjs.org/@img/sharp-win32-x64/-/sharp-win32-x64-0.34.5.tgz. Extracting by manifest.
+788 silly tarball no local data for @img/colour@https://registry.npmjs.org/@img/colour/-/colour-1.0.0.tgz. Extracting by manifest.
+789 silly tarball no local data for @esbuild/win32-x64@https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.25.8.tgz. Extracting by manifest.
+790 silly tarball no local data for @capsizecss/unpack@https://registry.npmjs.org/@capsizecss/unpack/-/unpack-3.0.1.tgz. Extracting by manifest.
+791 silly tarball no local data for @emnapi/runtime@https://registry.npmjs.org/@emnapi/runtime/-/runtime-1.7.1.tgz. Extracting by manifest.
+792 silly tarball no local data for @babel/types@https://registry.npmjs.org/@babel/types/-/types-7.28.5.tgz. Extracting by manifest.
+793 silly tarball no local data for @babel/parser@https://registry.npmjs.org/@babel/parser/-/parser-7.28.5.tgz. Extracting by manifest.
+794 silly tarball no local data for @babel/helper-validator-identifier@https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.28.5.tgz. Extracting by manifest.
+795 silly tarball no local data for @babel/helper-string-parser@https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.27.1.tgz. Extracting by manifest.
+796 silly tarball no local data for @ampproject/remapping@https://registry.npmjs.org/@ampproject/remapping/-/remapping-2.3.0.tgz. Extracting by manifest.
+797 silly tarball no local data for @astrojs/prism@https://registry.npmjs.org/@astrojs/prism/-/prism-3.3.0.tgz. Extracting by manifest.
+798 silly tarball no local data for @astrojs/internal-helpers@https://registry.npmjs.org/@astrojs/internal-helpers/-/internal-helpers-0.7.5.tgz. Extracting by manifest.
+799 silly tarball no local data for @astrojs/markdown-remark@https://registry.npmjs.org/@astrojs/markdown-remark/-/markdown-remark-6.3.10.tgz. Extracting by manifest.
+800 silly tarball no local data for @astrojs/compiler@https://registry.npmjs.org/@astrojs/compiler/-/compiler-2.13.0.tgz. Extracting by manifest.
+801 silly tarball no local data for kleur@https://registry.npmjs.org/kleur/-/kleur-3.0.3.tgz. Extracting by manifest.
+802 silly tarball no local data for entities@https://registry.npmjs.org/entities/-/entities-4.5.0.tgz. Extracting by manifest.
+803 silly tarball no local data for picomatch@https://registry.npmjs.org/picomatch/-/picomatch-2.3.1.tgz. Extracting by manifest.
+804 silly tarball no local data for mdn-data@https://registry.npmjs.org/mdn-data/-/mdn-data-2.0.28.tgz. Extracting by manifest.
+805 silly tarball no local data for css-tree@https://registry.npmjs.org/css-tree/-/css-tree-2.2.1.tgz. Extracting by manifest.
+806 silly tarball no local data for string-width@https://registry.npmjs.org/string-width/-/string-width-4.2.3.tgz. Extracting by manifest.
+807 silly tarball no local data for strip-ansi@https://registry.npmjs.org/strip-ansi/-/strip-ansi-6.0.1.tgz. Extracting by manifest.
+808 silly tarball no local data for estree-walker@https://registry.npmjs.org/estree-walker/-/estree-walker-2.0.2.tgz. Extracting by manifest.
+809 silly tarball no local data for emoji-regex@https://registry.npmjs.org/emoji-regex/-/emoji-regex-8.0.0.tgz. Extracting by manifest.
+810 silly tarball no local data for ansi-regex@https://registry.npmjs.org/ansi-regex/-/ansi-regex-5.0.1.tgz. Extracting by manifest.
+811 silly tarball no local data for @astrojs/telemetry@https://registry.npmjs.org/@astrojs/telemetry/-/telemetry-3.3.0.tgz. Extracting by manifest.
+812 silly tarball no local data for @shikijs/engine-oniguruma@https://registry.npmjs.org/@shikijs/engine-oniguruma/-/engine-oniguruma-3.19.0.tgz. Extracting by manifest.
+813 http fetch GET 200 https://registry.npmjs.org/yocto-spinner/-/yocto-spinner-0.2.3.tgz 918ms (cache miss)
+814 http fetch GET 200 https://registry.npmjs.org/xxhash-wasm/-/xxhash-wasm-1.1.0.tgz 1122ms (cache miss)
+815 http fetch GET 200 https://registry.npmjs.org/vitefu/-/vitefu-1.1.1.tgz 1229ms (cache miss)
+816 http fetch GET 200 https://registry.npmjs.org/wrap-ansi/-/wrap-ansi-9.0.0.tgz 1311ms (cache miss)
+817 http fetch GET 200 https://registry.npmjs.org/zwitch/-/zwitch-2.0.4.tgz 1358ms (cache miss)
+818 http fetch GET 200 https://registry.npmjs.org/yargs-parser/-/yargs-parser-21.1.1.tgz 1411ms (cache miss)
+819 http fetch GET 200 https://registry.npmjs.org/widest-line/-/widest-line-5.0.0.tgz 1452ms (cache miss)
+820 http fetch GET 200 https://registry.npmjs.org/vfile-location/-/vfile-location-5.0.3.tgz 1466ms (cache miss)
+821 http fetch GET 200 https://registry.npmjs.org/yocto-queue/-/yocto-queue-1.2.1.tgz 1522ms (cache miss)
+822 http fetch GET 200 https://registry.npmjs.org/which-pm-runs/-/which-pm-runs-1.1.0.tgz 1552ms (cache miss)
+823 http fetch GET 200 https://registry.npmjs.org/npm 2521ms
+824 http fetch GET 200 https://registry.npmjs.org/vfile-message/-/vfile-message-4.0.2.tgz 1830ms (cache miss)
+825 http fetch GET 200 https://registry.npmjs.org/yoctocolors/-/yoctocolors-2.1.1.tgz 1846ms (cache miss)
+826 http fetch GET 200 https://registry.npmjs.org/yallist/-/yallist-5.0.0.tgz 1849ms (cache miss)
+827 http fetch GET 200 https://registry.npmjs.org/unist-util-stringify-position/-/unist-util-stringify-position-4.0.0.tgz 1874ms (cache miss)
+828 http fetch GET 200 https://registry.npmjs.org/unist-util-visit-children/-/unist-util-visit-children-3.0.0.tgz 2209ms (cache miss)
+829 http fetch GET 200 https://registry.npmjs.org/unist-util-find-after/-/unist-util-find-after-5.0.0.tgz 2298ms (cache miss)
+830 http fetch GET 200 https://registry.npmjs.org/web-namespaces/-/web-namespaces-2.0.1.tgz 2510ms (cache miss)
+831 http fetch GET 200 https://registry.npmjs.org/unist-util-remove-position/-/unist-util-remove-position-5.0.0.tgz 2566ms (cache miss)
+832 http fetch GET 200 https://registry.npmjs.org/unicode-trie/-/unicode-trie-2.0.0.tgz 2622ms (cache miss)
+833 http fetch GET 200 https://registry.npmjs.org/unist-util-visit-parents/-/unist-util-visit-parents-6.0.2.tgz 2659ms (cache miss)
+834 http fetch GET 200 https://registry.npmjs.org/unist-util-modify-children/-/unist-util-modify-children-4.0.0.tgz 2729ms (cache miss)
+835 http fetch GET 200 https://registry.npmjs.org/uncrypto/-/uncrypto-0.1.3.tgz 2786ms (cache miss)
+836 http fetch GET 200 https://registry.npmjs.org/unifont/-/unifont-0.6.0.tgz 2804ms (cache miss)
+837 http fetch GET 200 https://registry.npmjs.org/unist-util-position/-/unist-util-position-5.0.0.tgz 2820ms (cache miss)
+838 http fetch GET 200 https://registry.npmjs.org/unist-util-visit/-/unist-util-visit-5.0.0.tgz 2890ms (cache miss)
+839 http fetch GET 200 https://registry.npmjs.org/undici-types/-/undici-types-7.8.0.tgz 3001ms (cache miss)
+840 http fetch GET 200 https://registry.npmjs.org/unicode-properties/-/unicode-properties-1.4.1.tgz 3089ms (cache miss)
+841 http fetch GET 200 https://registry.npmjs.org/ufo/-/ufo-1.6.1.tgz 3335ms (cache miss)
+842 http fetch GET 200 https://registry.npmjs.org/tslib/-/tslib-2.8.1.tgz 3517ms (cache miss)
+843 http fetch GET 200 https://registry.npmjs.org/unist-util-is/-/unist-util-is-6.0.0.tgz 3576ms (cache miss)
+844 http fetch GET 200 https://registry.npmjs.org/trim-lines/-/trim-lines-3.0.1.tgz 3651ms (cache miss)
+845 http fetch GET 200 https://registry.npmjs.org/vite/-/vite-6.4.1.tgz 3691ms (cache miss)
+846 http fetch GET 200 https://registry.npmjs.org/ultrahtml/-/ultrahtml-1.6.0.tgz 3744ms (cache miss)
+847 http fetch GET 200 https://registry.npmjs.org/trough/-/trough-2.2.0.tgz 3765ms (cache miss)
+848 http fetch GET 200 https://registry.npmjs.org/tinyexec/-/tinyexec-1.0.2.tgz 3803ms (cache miss)
+849 http fetch GET 200 https://registry.npmjs.org/tiny-inflate/-/tiny-inflate-1.0.3.tgz 3810ms (cache miss)
+850 http fetch GET 200 https://registry.npmjs.org/unified/-/unified-11.0.5.tgz 3850ms (cache miss)
+851 http fetch GET 200 https://registry.npmjs.org/tsconfck/-/tsconfck-3.1.6.tgz 3901ms (cache miss)
+852 http fetch GET 200 https://registry.npmjs.org/vfile/-/vfile-6.0.3.tgz 3942ms (cache miss)
+853 http fetch GET 200 https://registry.npmjs.org/unstorage/-/unstorage-1.17.3.tgz 3955ms (cache miss)
+854 http fetch GET 200 https://registry.npmjs.org/space-separated-tokens/-/space-separated-tokens-2.0.2.tgz 4108ms (cache miss)
+855 http fetch GET 200 https://registry.npmjs.org/tapable/-/tapable-2.2.2.tgz 4110ms (cache miss)
+856 http fetch GET 200 https://registry.npmjs.org/zod-to-ts/-/zod-to-ts-1.2.0.tgz 4143ms (cache miss)
+857 http fetch GET 200 https://registry.npmjs.org/strip-ansi/-/strip-ansi-7.1.0.tgz 4111ms (cache miss)
+858 http fetch GET 200 https://registry.npmjs.org/string-width/-/string-width-7.2.0.tgz 4115ms (cache miss)
+859 http fetch GET 200 https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.15.tgz 4123ms (cache miss)
+860 http fetch GET 200 https://registry.npmjs.org/sisteransi/-/sisteransi-1.0.5.tgz 4130ms (cache miss)
+861 http fetch GET 200 https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.1.tgz 4243ms (cache miss)
+862 http fetch GET 200 https://registry.npmjs.org/smol-toml/-/smol-toml-1.5.2.tgz 4259ms (cache miss)
+863 http fetch GET 200 https://registry.npmjs.org/sax/-/sax-1.4.3.tgz 4516ms (cache miss)
+864 http fetch GET 200 https://registry.npmjs.org/type-fest/-/type-fest-4.41.0.tgz 4540ms (cache miss)
+865 http fetch GET 200 https://registry.npmjs.org/tailwindcss/-/tailwindcss-4.1.11.tgz 4637ms (cache miss)
+866 http fetch GET 200 https://registry.npmjs.org/retext-latin/-/retext-latin-4.0.0.tgz 4688ms (cache miss)
+867 http fetch GET 200 https://registry.npmjs.org/retext/-/retext-9.0.0.tgz 4771ms (cache miss)
+868 http fetch GET 200 https://registry.npmjs.org/remark-smartypants/-/remark-smartypants-3.0.2.tgz 4928ms (cache miss)
+869 http fetch GET 200 https://registry.npmjs.org/semver/-/semver-7.7.3.tgz 4973ms (cache miss)
+870 http fetch GET 200 https://registry.npmjs.org/remark-stringify/-/remark-stringify-11.0.0.tgz 5056ms (cache miss)
+871 http fetch GET 200 https://registry.npmjs.org/remark-rehype/-/remark-rehype-11.1.2.tgz 5095ms (cache miss)
+872 http fetch GET 200 https://registry.npmjs.org/tar/-/tar-7.4.3.tgz 5192ms (cache miss)
+873 http fetch GET 200 https://registry.npmjs.org/remark-gfm/-/remark-gfm-4.0.1.tgz 5332ms (cache miss)
+874 http fetch GET 200 https://registry.npmjs.org/rehype/-/rehype-13.0.2.tgz 5350ms (cache miss)
+875 http fetch GET 200 https://registry.npmjs.org/sharp/-/sharp-0.34.5.tgz 5373ms (cache miss)
+876 http fetch GET 200 https://registry.npmjs.org/rehype-parse/-/rehype-parse-9.0.1.tgz 5385ms (cache miss)
+877 http fetch GET 200 https://registry.npmjs.org/retext-smartypants/-/retext-smartypants-6.2.0.tgz 5394ms (cache miss)
+878 http fetch GET 200 https://registry.npmjs.org/restructure/-/restructure-3.0.2.tgz 5403ms (cache miss)
+879 http fetch GET 200 https://registry.npmjs.org/stringify-entities/-/stringify-entities-4.0.4.tgz 5418ms (cache miss)
+880 http fetch GET 200 https://registry.npmjs.org/remark-parse/-/remark-parse-11.0.0.tgz 5589ms (cache miss)
+881 http fetch GET 200 https://registry.npmjs.org/radix3/-/radix3-1.1.2.tgz 5593ms (cache miss)
+882 http fetch GET 200 https://registry.npmjs.org/regex-utilities/-/regex-utilities-2.3.0.tgz 5600ms (cache miss)
+883 http fetch GET 200 https://registry.npmjs.org/regex-recursion/-/regex-recursion-6.0.2.tgz 5673ms (cache miss)
+884 http fetch GET 200 https://registry.npmjs.org/svgo/-/svgo-4.0.0.tgz 5743ms (cache miss)
+885 http fetch GET 200 https://registry.npmjs.org/readdirp/-/readdirp-4.1.2.tgz 5812ms (cache miss)
+886 http fetch GET 200 https://registry.npmjs.org/picomatch/-/picomatch-4.0.3.tgz 5855ms (cache miss)
+887 http fetch GET 200 https://registry.npmjs.org/rehype-raw/-/rehype-raw-7.0.0.tgz 5905ms (cache miss)
+888 http fetch GET 200 https://registry.npmjs.org/piccolore/-/piccolore-0.1.3.tgz 6042ms (cache miss)
+889 http fetch GET 200 https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz 6251ms (cache miss)
+890 http fetch GET 200 https://registry.npmjs.org/regex/-/regex-6.1.0.tgz 6259ms (cache miss)
+891 http fetch GET 200 https://registry.npmjs.org/p-timeout/-/p-timeout-6.1.4.tgz 6281ms (cache miss)
+892 http fetch GET 200 https://registry.npmjs.org/zod/-/zod-3.25.76.tgz 6384ms (cache miss)
+893 http fetch GET 200 https://registry.npmjs.org/package-manager-detector/-/package-manager-detector-1.6.0.tgz 6368ms (cache miss)
+894 http fetch GET 200 https://registry.npmjs.org/p-limit/-/p-limit-6.2.0.tgz 6377ms (cache miss)
+895 http fetch GET 200 https://registry.npmjs.org/property-information/-/property-information-7.1.0.tgz 6390ms (cache miss)
+896 http fetch GET 200 https://registry.npmjs.org/rehype-stringify/-/rehype-stringify-10.0.1.tgz 6428ms (cache miss)
+897 http fetch GET 200 https://registry.npmjs.org/postcss/-/postcss-8.5.6.tgz 6609ms (cache miss)
+898 http fetch GET 200 https://registry.npmjs.org/p-queue/-/p-queue-8.1.1.tgz 6614ms (cache miss)
+899 http fetch GET 200 https://registry.npmjs.org/parse5/-/parse5-7.3.0.tgz 6674ms (cache miss)
+900 http fetch GET 200 https://registry.npmjs.org/nlcst-to-string/-/nlcst-to-string-4.0.0.tgz 6690ms (cache miss)
+901 http fetch GET 200 https://registry.npmjs.org/ohash/-/ohash-2.0.11.tgz 6697ms (cache miss)
+902 http fetch GET 200 https://registry.npmjs.org/rollup/-/rollup-4.45.1.tgz 6729ms (cache miss)
+903 http fetch GET 200 https://registry.npmjs.org/normalize-path/-/normalize-path-3.0.0.tgz 6752ms (cache miss)
+904 http fetch GET 200 https://registry.npmjs.org/prompts/-/prompts-2.4.2.tgz 6764ms (cache miss)
+905 http fetch GET 200 https://registry.npmjs.org/ms/-/ms-2.1.3.tgz 6804ms (cache miss)
+906 http fetch GET 200 https://registry.npmjs.org/parse-latin/-/parse-latin-7.0.0.tgz 6843ms (cache miss)
+907 http fetch GET 200 https://registry.npmjs.org/neotraverse/-/neotraverse-0.6.18.tgz 6851ms (cache miss)
+908 http fetch GET 200 https://registry.npmjs.org/pako/-/pako-0.2.9.tgz 7019ms (cache miss)
+909 http fetch GET 200 https://registry.npmjs.org/ofetch/-/ofetch-1.5.1.tgz 7035ms (cache miss)
+910 http fetch GET 200 https://registry.npmjs.org/node-mock-http/-/node-mock-http-1.0.4.tgz 7039ms (cache miss)
+911 http fetch GET 200 https://registry.npmjs.org/micromark-util-symbol/-/micromark-util-symbol-2.0.1.tgz 7057ms (cache miss)
+912 http fetch GET 200 https://registry.npmjs.org/micromark-util-types/-/micromark-util-types-2.0.2.tgz 7098ms (cache miss)
+913 http fetch GET 200 https://registry.npmjs.org/micromark-util-resolve-all/-/micromark-util-resolve-all-2.0.1.tgz 7124ms (cache miss)
+914 http fetch GET 200 https://registry.npmjs.org/micromark-util-html-tag-name/-/micromark-util-html-tag-name-2.0.1.tgz 7214ms (cache miss)
+915 http fetch GET 200 https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz 7248ms (cache miss)
+916 http fetch GET 200 https://registry.npmjs.org/micromark-util-encode/-/micromark-util-encode-2.0.1.tgz 7341ms (cache miss)
+917 http fetch GET 200 https://registry.npmjs.org/shiki/-/shiki-3.19.0.tgz 7407ms (cache miss)
+918 http fetch GET 200 https://registry.npmjs.org/micromark-util-subtokenize/-/micromark-util-subtokenize-2.1.0.tgz 7407ms (cache miss)
+919 http fetch GET 200 https://registry.npmjs.org/micromark-util-decode-string/-/micromark-util-decode-string-2.0.1.tgz 7437ms (cache miss)
+920 http fetch GET 200 https://registry.npmjs.org/micromark-util-decode-numeric-character-reference/-/micromark-util-decode-numeric-character-reference-2.0.2.tgz 7441ms (cache miss)
+921 http fetch GET 200 https://registry.npmjs.org/micromark-util-normalize-identifier/-/micromark-util-normalize-identifier-2.0.1.tgz 7448ms (cache miss)
+922 http fetch GET 200 https://registry.npmjs.org/minizlib/-/minizlib-3.0.2.tgz 7468ms (cache miss)
+923 http fetch GET 200 https://registry.npmjs.org/micromark-util-sanitize-uri/-/micromark-util-sanitize-uri-2.0.1.tgz 7515ms (cache miss)
+924 http fetch GET 200 https://registry.npmjs.org/micromark-util-character/-/micromark-util-character-2.1.1.tgz 7530ms (cache miss)
+925 http fetch GET 200 https://registry.npmjs.org/micromark-util-chunked/-/micromark-util-chunked-2.0.1.tgz 7591ms (cache miss)
+926 http fetch GET 200 https://registry.npmjs.org/mrmime/-/mrmime-2.0.1.tgz 7613ms (cache miss)
+927 http fetch GET 200 https://registry.npmjs.org/micromark-util-classify-character/-/micromark-util-classify-character-2.0.1.tgz 7617ms (cache miss)
+928 http fetch GET 200 https://registry.npmjs.org/micromark-factory-whitespace/-/micromark-factory-whitespace-2.0.1.tgz 7615ms (cache miss)
+929 http fetch GET 200 https://registry.npmjs.org/micromark-util-combine-extensions/-/micromark-util-combine-extensions-2.0.1.tgz 7635ms (cache miss)
+930 http fetch GET 200 https://registry.npmjs.org/micromark-factory-title/-/micromark-factory-title-2.0.1.tgz 7681ms (cache miss)
+931 http fetch GET 200 https://registry.npmjs.org/retext-stringify/-/retext-stringify-4.0.0.tgz 7732ms (cache miss)
+932 http fetch GET 200 https://registry.npmjs.org/mkdirp/-/mkdirp-3.0.1.tgz 7715ms (cache miss)
+933 http fetch GET 200 https://registry.npmjs.org/micromark-factory-space/-/micromark-factory-space-2.0.1.tgz 7712ms (cache miss)
+934 http fetch GET 200 https://registry.npmjs.org/micromark-extension-gfm-tagfilter/-/micromark-extension-gfm-tagfilter-2.0.0.tgz 7757ms (cache miss)
+935 http fetch GET 200 https://registry.npmjs.org/micromark-factory-destination/-/micromark-factory-destination-2.0.1.tgz 7806ms (cache miss)
+936 http fetch GET 200 https://registry.npmjs.org/nth-check/-/nth-check-2.1.1.tgz 7848ms (cache miss)
+937 http fetch GET 200 https://registry.npmjs.org/minipass/-/minipass-7.1.2.tgz 7865ms (cache miss)
+938 http fetch GET 200 https://registry.npmjs.org/micromark-extension-gfm-autolink-literal/-/micromark-extension-gfm-autolink-literal-2.1.0.tgz 7886ms (cache miss)
+939 http fetch GET 200 https://registry.npmjs.org/micromark-extension-gfm-footnote/-/micromark-extension-gfm-footnote-2.1.0.tgz 7916ms (cache miss)
+940 http fetch GET 200 https://registry.npmjs.org/micromark-extension-gfm-strikethrough/-/micromark-extension-gfm-strikethrough-2.1.0.tgz 7931ms (cache miss)
+941 http fetch GET 200 https://registry.npmjs.org/micromark-factory-label/-/micromark-factory-label-2.0.1.tgz 7974ms (cache miss)
+942 http fetch GET 200 https://registry.npmjs.org/mdast-util-to-string/-/mdast-util-to-string-4.0.0.tgz 7995ms (cache miss)
+943 http fetch GET 200 https://registry.npmjs.org/node-fetch-native/-/node-fetch-native-1.6.7.tgz 8040ms (cache miss)
+944 http fetch GET 200 https://registry.npmjs.org/micromark-extension-gfm-table/-/micromark-extension-gfm-table-2.1.1.tgz 8049ms (cache miss)
+945 http fetch GET 200 https://registry.npmjs.org/mdast-util-phrasing/-/mdast-util-phrasing-4.1.0.tgz 8115ms (cache miss)
+946 http fetch GET 200 https://registry.npmjs.org/micromark-extension-gfm-task-list-item/-/micromark-extension-gfm-task-list-item-2.1.0.tgz 8123ms (cache miss)
+947 http fetch GET 200 https://registry.npmjs.org/oniguruma-parser/-/oniguruma-parser-0.12.1.tgz 8152ms (cache miss)
+948 http fetch GET 200 https://registry.npmjs.org/mdast-util-gfm-table/-/mdast-util-gfm-table-2.0.0.tgz 8143ms (cache miss)
+949 http fetch GET 200 https://registry.npmjs.org/micromark-extension-gfm/-/micromark-extension-gfm-3.0.0.tgz 8167ms (cache miss)
+950 http fetch GET 200 https://registry.npmjs.org/mdast-util-gfm-footnote/-/mdast-util-gfm-footnote-2.1.0.tgz 8207ms (cache miss)
+951 http fetch GET 200 https://registry.npmjs.org/mdast-util-gfm-task-list-item/-/mdast-util-gfm-task-list-item-2.0.0.tgz 8223ms (cache miss)
+952 http fetch GET 200 https://registry.npmjs.org/mdast-util-gfm-autolink-literal/-/mdast-util-gfm-autolink-literal-2.0.1.tgz 8481ms (cache miss)
+953 http fetch GET 200 https://registry.npmjs.org/mdast-util-gfm-strikethrough/-/mdast-util-gfm-strikethrough-2.0.0.tgz 8489ms (cache miss)
+954 http fetch GET 200 https://registry.npmjs.org/mdast-util-definitions/-/mdast-util-definitions-6.0.0.tgz 8537ms (cache miss)
+955 http fetch GET 200 https://registry.npmjs.org/mdast-util-find-and-replace/-/mdast-util-find-and-replace-3.0.2.tgz 8540ms (cache miss)
+956 http fetch GET 200 https://registry.npmjs.org/markdown-table/-/markdown-table-3.0.4.tgz 8603ms (cache miss)
+957 http fetch GET 200 https://registry.npmjs.org/longest-streak/-/longest-streak-3.1.0.tgz 8641ms (cache miss)
+958 http fetch GET 200 https://registry.npmjs.org/mdast-util-from-markdown/-/mdast-util-from-markdown-2.0.2.tgz 8647ms (cache miss)
+959 http fetch GET 200 https://registry.npmjs.org/is-wsl/-/is-wsl-3.1.0.tgz 8733ms (cache miss)
+960 http fetch GET 200 https://registry.npmjs.org/is-plain-obj/-/is-plain-obj-4.1.0.tgz 8746ms (cache miss)
+961 http fetch GET 200 https://registry.npmjs.org/micromark/-/micromark-4.0.2.tgz 8799ms (cache miss)
+962 http fetch GET 200 https://registry.npmjs.org/mdast-util-to-hast/-/mdast-util-to-hast-13.2.1.tgz 8830ms (cache miss)
+963 http fetch GET 200 https://registry.npmjs.org/oniguruma-to-es/-/oniguruma-to-es-4.3.4.tgz 8910ms (cache miss)
+964 http fetch GET 200 https://registry.npmjs.org/is-fullwidth-code-point/-/is-fullwidth-code-point-3.0.0.tgz 8939ms (cache miss)
+965 http fetch GET 200 https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-2.1.2.tgz 8960ms (cache miss)
+966 http fetch GET 200 https://registry.npmjs.org/mdast-util-gfm/-/mdast-util-gfm-3.1.0.tgz 9023ms (cache miss)
+967 http fetch GET 200 https://registry.npmjs.org/micromark-core-commonmark/-/micromark-core-commonmark-2.0.3.tgz 9041ms (cache miss)
+968 http fetch GET 200 https://registry.npmjs.org/is-docker/-/is-docker-3.0.0.tgz 9045ms (cache miss)
+969 http fetch GET 200 https://registry.npmjs.org/prismjs/-/prismjs-1.30.0.tgz 9189ms (cache miss)
+970 http fetch GET 200 https://registry.npmjs.org/iron-webcrypto/-/iron-webcrypto-1.2.1.tgz 9185ms (cache miss)
+971 http fetch GET 200 https://registry.npmjs.org/is-inside-container/-/is-inside-container-1.0.0.tgz 9192ms (cache miss)
+972 http fetch GET 200 https://registry.npmjs.org/lightningcss/-/lightningcss-1.30.1.tgz 9214ms (cache miss)
+973 http fetch GET 200 https://registry.npmjs.org/html-void-elements/-/html-void-elements-3.0.0.tgz 9304ms (cache miss)
+974 http fetch GET 200 https://registry.npmjs.org/html-escaper/-/html-escaper-3.0.3.tgz 9328ms (cache miss)
+975 http fetch GET 200 https://registry.npmjs.org/hast-util-whitespace/-/hast-util-whitespace-3.0.0.tgz 9330ms (cache miss)
+976 http fetch GET 200 https://registry.npmjs.org/magicast/-/magicast-0.5.1.tgz 9341ms (cache miss)
+977 http fetch GET 200 https://registry.npmjs.org/hast-util-parse-selector/-/hast-util-parse-selector-4.0.0.tgz 9418ms (cache miss)
+978 http fetch GET 200 https://registry.npmjs.org/hast-util-to-parse5/-/hast-util-to-parse5-8.0.1.tgz 9419ms (cache miss)
+979 http fetch GET 200 https://registry.npmjs.org/import-meta-resolve/-/import-meta-resolve-4.2.0.tgz 9450ms (cache miss)
+980 http fetch GET 200 https://registry.npmjs.org/js-yaml/-/js-yaml-4.1.1.tgz 9455ms (cache miss)
+981 http fetch GET 200 https://registry.npmjs.org/hast-util-raw/-/hast-util-raw-9.1.0.tgz 9488ms (cache miss)
+982 http fetch GET 200 https://registry.npmjs.org/hast-util-is-element/-/hast-util-is-element-3.0.0.tgz 9515ms (cache miss)
+983 http fetch GET 200 https://registry.npmjs.org/hast-util-from-parse5/-/hast-util-from-parse5-8.0.3.tgz 9539ms (cache miss)
+984 http fetch GET 200 https://registry.npmjs.org/mdn-data/-/mdn-data-2.12.2.tgz 9621ms (cache miss)
+985 http fetch GET 200 https://registry.npmjs.org/hast-util-from-html/-/hast-util-from-html-2.0.3.tgz 9652ms (cache miss)
+986 http fetch GET 200 https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.11.tgz 9671ms (cache miss)
+987 http fetch GET 200 https://registry.npmjs.org/hastscript/-/hastscript-9.0.1.tgz 9758ms (cache miss)
+988 http fetch GET 200 https://registry.npmjs.org/http-cache-semantics/-/http-cache-semantics-4.2.0.tgz 9772ms (cache miss)
+989 http fetch GET 200 https://registry.npmjs.org/github-slugger/-/github-slugger-2.0.0.tgz 9801ms (cache miss)
+990 http fetch GET 200 https://registry.npmjs.org/get-east-asian-width/-/get-east-asian-width-1.3.0.tgz 9806ms (cache miss)
+991 http fetch GET 200 https://registry.npmjs.org/hast-util-to-html/-/hast-util-to-html-9.0.5.tgz 9822ms (cache miss)
+992 http fetch GET 200 https://registry.npmjs.org/fontace/-/fontace-0.3.1.tgz 9860ms (cache miss)
+993 http fetch GET 200 https://registry.npmjs.org/hast-util-to-text/-/hast-util-to-text-4.0.2.tgz 9877ms (cache miss)
+994 http fetch GET 200 https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz 9941ms (cache miss)
+995 http fetch GET 200 https://registry.npmjs.org/estree-walker/-/estree-walker-3.0.3.tgz 9966ms (cache miss)
+996 http fetch GET 200 https://registry.npmjs.org/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz 9968ms (cache miss)
+997 http fetch GET 200 https://registry.npmjs.org/escape-string-regexp/-/escape-string-regexp-5.0.0.tgz 10037ms (cache miss)
+998 http fetch GET 200 https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz 10118ms (cache miss)
+999 http fetch GET 200 https://registry.npmjs.org/extend/-/extend-3.0.2.tgz 10100ms (cache miss)
+1000 http fetch GET 200 https://registry.npmjs.org/eventemitter3/-/eventemitter3-5.0.1.tgz 10100ms (cache miss)
+1001 http fetch GET 200 https://registry.npmjs.org/es-module-lexer/-/es-module-lexer-1.7.0.tgz 10135ms (cache miss)
+1002 http fetch GET 200 https://registry.npmjs.org/h3/-/h3-1.15.4.tgz 10158ms (cache miss)
+1003 http fetch GET 200 https://registry.npmjs.org/emoji-regex/-/emoji-regex-10.4.0.tgz 10244ms (cache miss)
+1004 http fetch GET 200 https://registry.npmjs.org/domelementtype/-/domelementtype-2.3.0.tgz 10366ms (cache miss)
+1005 http fetch GET 200 https://registry.npmjs.org/flattie/-/flattie-1.1.1.tgz 10500ms (cache miss)
+1006 http fetch GET 200 https://registry.npmjs.org/dset/-/dset-3.1.4.tgz 10515ms (cache miss)
+1007 http fetch GET 200 https://registry.npmjs.org/esbuild/-/esbuild-0.25.8.tgz 10594ms (cache miss)
+1008 http fetch GET 200 https://registry.npmjs.org/dlv/-/dlv-1.1.3.tgz 10593ms (cache miss)
+1009 http fetch GET 200 https://registry.npmjs.org/dfa/-/dfa-1.2.0.tgz 10595ms (cache miss)
+1010 http fetch GET 200 https://registry.npmjs.org/domhandler/-/domhandler-5.0.3.tgz 10624ms (cache miss)
+1011 http fetch GET 200 https://registry.npmjs.org/dom-serializer/-/dom-serializer-2.0.0.tgz 10656ms (cache miss)
+1012 http fetch GET 200 https://registry.npmjs.org/domutils/-/domutils-3.2.2.tgz 10717ms (cache miss)
+1013 http fetch GET 200 https://registry.npmjs.org/deterministic-object-hash/-/deterministic-object-hash-2.0.2.tgz 10890ms (cache miss)
+1014 http fetch GET 200 https://registry.npmjs.org/devlop/-/devlop-1.1.0.tgz 10953ms (cache miss)
+1015 http fetch GET 200 https://registry.npmjs.org/devalue/-/devalue-5.6.1.tgz 10960ms (cache miss)
+1016 http fetch GET 200 https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz 10995ms (cache miss)
+1017 http fetch GET 200 https://registry.npmjs.org/dequal/-/dequal-2.0.3.tgz 11020ms (cache miss)
+1018 http fetch GET 200 https://registry.npmjs.org/destr/-/destr-2.0.5.tgz 11038ms (cache miss)
+1019 http fetch GET 200 https://registry.npmjs.org/defu/-/defu-6.1.4.tgz 11071ms (cache miss)
+1020 http fetch GET 200 https://registry.npmjs.org/debug/-/debug-4.4.3.tgz 11097ms (cache miss)
+1021 http fetch GET 200 https://registry.npmjs.org/decode-named-character-reference/-/decode-named-character-reference-1.2.0.tgz 11144ms (cache miss)
+1022 http fetch GET 200 https://registry.npmjs.org/enhanced-resolve/-/enhanced-resolve-5.18.2.tgz 11155ms (cache miss)
+1023 http fetch GET 200 https://registry.npmjs.org/cssesc/-/cssesc-3.0.0.tgz 11271ms (cache miss)
+1024 http fetch GET 200 https://registry.npmjs.org/diff/-/diff-5.2.0.tgz 11312ms (cache miss)
+1025 http fetch GET 200 https://registry.npmjs.org/css-what/-/css-what-6.2.2.tgz 11311ms (cache miss)
+1026 http fetch GET 200 https://registry.npmjs.org/common-ancestor-path/-/common-ancestor-path-1.0.1.tgz 11447ms (cache miss)
+1027 http fetch GET 200 https://registry.npmjs.org/comma-separated-tokens/-/comma-separated-tokens-2.0.3.tgz 11448ms (cache miss)
+1028 http fetch GET 200 https://registry.npmjs.org/cookie-es/-/cookie-es-1.2.2.tgz 11479ms (cache miss)
+1029 http fetch GET 200 https://registry.npmjs.org/cookie/-/cookie-1.0.2.tgz 11481ms (cache miss)
+1030 http fetch GET 200 https://registry.npmjs.org/clone/-/clone-2.1.2.tgz 11599ms (cache miss)
+1031 http fetch GET 200 https://registry.npmjs.org/commander/-/commander-11.1.0.tgz 11655ms (cache miss)
+1032 http fetch GET 200 https://registry.npmjs.org/css-select/-/css-select-5.2.2.tgz 11727ms (cache miss)
+1033 http fetch GET 200 https://registry.npmjs.org/ci-info/-/ci-info-4.3.1.tgz 11753ms (cache miss)
+1034 http fetch GET 200 https://registry.npmjs.org/cli-boxes/-/cli-boxes-3.0.0.tgz 11763ms (cache miss)
+1035 http fetch GET 200 https://registry.npmjs.org/chownr/-/chownr-3.0.0.tgz 11881ms (cache miss)
+1036 http fetch GET 200 https://registry.npmjs.org/character-entities-legacy/-/character-entities-legacy-3.0.0.tgz 11902ms (cache miss)
+1037 http fetch GET 200 https://registry.npmjs.org/csso/-/csso-5.0.5.tgz 11916ms (cache miss)
+1038 http fetch GET 200 https://registry.npmjs.org/entities/-/entities-6.0.1.tgz 11945ms (cache miss)
+1039 http fetch GET 200 https://registry.npmjs.org/ccount/-/ccount-2.0.1.tgz 11934ms (cache miss)
+1040 http fetch GET 200 https://registry.npmjs.org/character-entities-html4/-/character-entities-html4-2.1.0.tgz 11951ms (cache miss)
+1041 http fetch GET 200 https://registry.npmjs.org/clsx/-/clsx-2.1.1.tgz 12082ms (cache miss)
+1042 http fetch GET 200 https://registry.npmjs.org/boolbase/-/boolbase-1.0.0.tgz 12079ms (cache miss)
+1043 http fetch GET 200 https://registry.npmjs.org/boxen/-/boxen-8.0.1.tgz 12105ms (cache miss)
+1044 http fetch GET 200 https://registry.npmjs.org/chalk/-/chalk-5.4.1.tgz 12198ms (cache miss)
+1045 http fetch GET 200 https://registry.npmjs.org/lru-cache/-/lru-cache-10.4.3.tgz 12241ms (cache miss)
+1046 http fetch GET 200 https://registry.npmjs.org/bail/-/bail-2.0.2.tgz 12331ms (cache miss)
+1047 http fetch GET 200 https://registry.npmjs.org/base-64/-/base-64-1.0.0.tgz 12417ms (cache miss)
+1048 http fetch GET 200 https://registry.npmjs.org/chokidar/-/chokidar-4.0.3.tgz 12472ms (cache miss)
+1049 http fetch GET 200 https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz 12712ms (cache miss)
+1050 http fetch GET 200 https://registry.npmjs.org/array-iterate/-/array-iterate-2.0.1.tgz 12725ms (cache miss)
+1051 http fetch GET 200 https://registry.npmjs.org/jiti/-/jiti-2.5.1.tgz 12912ms (cache miss)
+1052 http fetch GET 200 https://registry.npmjs.org/anymatch/-/anymatch-3.1.3.tgz 12897ms (cache miss)
+1053 http fetch GET 200 https://registry.npmjs.org/camelcase/-/camelcase-8.0.0.tgz 13144ms (cache miss)
+1054 http fetch GET 200 https://registry.npmjs.org/crossws/-/crossws-0.3.5.tgz 13180ms (cache miss)
+1055 http fetch GET 200 https://registry.npmjs.org/ansi-styles/-/ansi-styles-6.2.1.tgz 13210ms (cache miss)
+1056 http fetch GET 200 https://registry.npmjs.org/ansi-regex/-/ansi-regex-6.1.0.tgz 13267ms (cache miss)
+1057 http fetch GET 200 https://registry.npmjs.org/ansi-align/-/ansi-align-3.0.1.tgz 13390ms (cache miss)
+1058 http fetch GET 200 https://registry.npmjs.org/@ungap/structured-clone/-/structured-clone-1.3.0.tgz 13478ms (cache miss)
+1059 http fetch GET 200 https://registry.npmjs.org/@types/nlcst/-/nlcst-2.0.3.tgz 13536ms (cache miss)
+1060 http fetch GET 200 https://registry.npmjs.org/@types/unist/-/unist-3.0.3.tgz 13547ms (cache miss)
+1061 http fetch GET 200 https://registry.npmjs.org/@types/ms/-/ms-2.1.0.tgz 13585ms (cache miss)
+1062 http fetch GET 200 https://registry.npmjs.org/character-entities/-/character-entities-2.0.2.tgz 13885ms (cache miss)
+1063 http fetch GET 200 https://registry.npmjs.org/@types/hast/-/hast-3.0.4.tgz 13894ms (cache miss)
+1064 http fetch GET 200 https://registry.npmjs.org/@types/estree/-/estree-1.0.8.tgz 13932ms (cache miss)
+1065 http fetch GET 200 https://registry.npmjs.org/@types/debug/-/debug-4.1.12.tgz 13954ms (cache miss)
+1066 http fetch GET 200 https://registry.npmjs.org/axobject-query/-/axobject-query-4.1.0.tgz 13967ms (cache miss)
+1067 http fetch GET 200 https://registry.npmjs.org/@types/mdast/-/mdast-4.0.4.tgz 13960ms (cache miss)
+1068 http fetch GET 200 https://registry.npmjs.org/@types/fontkit/-/fontkit-2.0.8.tgz 14144ms (cache miss)
+1069 http fetch GET 200 https://registry.npmjs.org/@tailwindcss/vite/-/vite-4.1.11.tgz 14330ms (cache miss)
+1070 http fetch GET 200 https://registry.npmjs.org/@tailwindcss/oxide/-/oxide-4.1.11.tgz 14346ms (cache miss)
+1071 http fetch GET 200 https://registry.npmjs.org/brotli/-/brotli-1.3.3.tgz 14366ms (cache miss)
+1072 http fetch GET 200 https://registry.npmjs.org/@shikijs/vscode-textmate/-/vscode-textmate-10.0.2.tgz 14354ms (cache miss)
+1073 http fetch GET 200 https://registry.npmjs.org/aria-query/-/aria-query-5.3.2.tgz 14391ms (cache miss)
+1074 http fetch GET 200 https://registry.npmjs.org/@shikijs/types/-/types-3.19.0.tgz 14877ms (cache miss)
+1075 http fetch GET 200 https://registry.npmjs.org/argparse/-/argparse-2.0.1.tgz 15034ms (cache miss)
+1076 http fetch GET 200 https://registry.npmjs.org/zod-to-json-schema/-/zod-to-json-schema-3.25.0.tgz 15301ms (cache miss)
+1077 http fetch GET 200 https://registry.npmjs.org/@shikijs/core/-/core-3.19.0.tgz 15254ms (cache miss)
+1078 http fetch GET 200 https://registry.npmjs.org/@oslojs/encoding/-/encoding-1.1.0.tgz 15522ms (cache miss)
+1079 http fetch GET 200 https://registry.npmjs.org/@shikijs/engine-javascript/-/engine-javascript-3.19.0.tgz 15540ms (cache miss)
+1080 http fetch GET 200 https://registry.npmjs.org/@rollup/pluginutils/-/pluginutils-5.3.0.tgz 15678ms (cache miss)
+1081 http fetch GET 200 https://registry.npmjs.org/@tailwindcss/node/-/node-4.1.11.tgz 15728ms (cache miss)
+1082 http fetch GET 200 https://registry.npmjs.org/@shikijs/themes/-/themes-3.19.0.tgz 15788ms (cache miss)
+1083 http fetch GET 200 https://registry.npmjs.org/@swc/helpers/-/helpers-0.5.17.tgz 15883ms (cache miss)
+1084 http fetch GET 200 https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz 15870ms (cache miss)
+1085 http fetch GET 200 https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz 16092ms (cache miss)
+1086 http fetch GET 200 https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.29.tgz 16170ms (cache miss)
+1087 http fetch GET 200 https://registry.npmjs.org/@types/node/-/node-24.1.0.tgz 16199ms (cache miss)
+1088 http fetch GET 200 https://registry.npmjs.org/fontkit/-/fontkit-2.0.4.tgz 16359ms (cache miss)
+1089 http fetch GET 200 https://registry.npmjs.org/@img/colour/-/colour-1.0.0.tgz 16540ms (cache miss)
+1090 http fetch GET 200 https://registry.npmjs.org/@capsizecss/unpack/-/unpack-3.0.1.tgz 16547ms (cache miss)
+1091 http fetch GET 200 https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.12.tgz 16828ms (cache miss)
+1092 http fetch GET 200 https://registry.npmjs.org/@emnapi/runtime/-/runtime-1.7.1.tgz 16971ms (cache miss)
+1093 http fetch GET 200 https://registry.npmjs.org/@isaacs/fs-minipass/-/fs-minipass-4.0.1.tgz 17023ms (cache miss)
+1094 http fetch GET 200 https://registry.npmjs.org/acorn/-/acorn-8.15.0.tgz 17160ms (cache miss)
+1095 http fetch GET 200 https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.27.1.tgz 17165ms (cache miss)
+1096 http fetch GET 200 https://registry.npmjs.org/@ampproject/remapping/-/remapping-2.3.0.tgz 17613ms (cache miss)
+1097 http fetch GET 200 https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.28.5.tgz 17675ms (cache miss)
+1098 http fetch GET 200 https://registry.npmjs.org/@astrojs/internal-helpers/-/internal-helpers-0.7.5.tgz 17847ms (cache miss)
+1099 http fetch GET 200 https://registry.npmjs.org/@astrojs/prism/-/prism-3.3.0.tgz 18034ms (cache miss)
+1100 http fetch GET 200 https://registry.npmjs.org/kleur/-/kleur-3.0.3.tgz 18046ms (cache miss)
+1101 http fetch GET 200 https://registry.npmjs.org/astro/-/astro-5.16.5.tgz 18207ms (cache miss)
+1102 http fetch GET 200 https://registry.npmjs.org/@astrojs/markdown-remark/-/markdown-remark-6.3.10.tgz 18392ms (cache miss)
+1103 http fetch GET 200 https://registry.npmjs.org/css-tree/-/css-tree-3.1.0.tgz 18475ms (cache miss)
+1104 http fetch GET 200 https://registry.npmjs.org/string-width/-/string-width-4.2.3.tgz 18685ms (cache miss)
+1105 http fetch GET 200 https://registry.npmjs.org/@babel/parser/-/parser-7.28.5.tgz 18873ms (cache miss)
+1106 http fetch GET 200 https://registry.npmjs.org/strip-ansi/-/strip-ansi-6.0.1.tgz 18941ms (cache miss)
+1107 http fetch GET 200 https://registry.npmjs.org/mdn-data/-/mdn-data-2.0.28.tgz 18946ms (cache miss)
+1108 http fetch GET 200 https://registry.npmjs.org/emoji-regex/-/emoji-regex-8.0.0.tgz 19161ms (cache miss)
+1109 http fetch GET 200 https://registry.npmjs.org/ansi-regex/-/ansi-regex-5.0.1.tgz 19165ms (cache miss)
+1110 http fetch GET 200 https://registry.npmjs.org/estree-walker/-/estree-walker-2.0.2.tgz 19182ms (cache miss)
+1111 http fetch GET 200 https://registry.npmjs.org/picomatch/-/picomatch-2.3.1.tgz 19206ms (cache miss)
+1112 http fetch GET 200 https://registry.npmjs.org/@astrojs/telemetry/-/telemetry-3.3.0.tgz 19260ms (cache miss)
+1113 http fetch GET 200 https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz 19445ms (cache miss)
+1114 http fetch GET 200 https://registry.npmjs.org/entities/-/entities-4.5.0.tgz 19948ms (cache miss)
+1115 http fetch GET 200 https://registry.npmjs.org/@shikijs/engine-oniguruma/-/engine-oniguruma-3.19.0.tgz 21379ms (cache miss)
+1116 http fetch GET 200 https://registry.npmjs.org/@babel/types/-/types-7.28.5.tgz 22455ms (cache miss)
+1117 http fetch GET 200 https://registry.npmjs.org/css-tree/-/css-tree-2.2.1.tgz 23291ms (cache miss)
+1118 http fetch GET 200 https://registry.npmjs.org/@shikijs/langs/-/langs-3.19.0.tgz 25970ms (cache miss)
+1119 http fetch GET 200 https://registry.npmjs.org/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.45.1.tgz 26061ms (cache miss)
+1120 http fetch GET 200 https://registry.npmjs.org/lightningcss-win32-x64-msvc/-/lightningcss-win32-x64-msvc-1.30.1.tgz 28166ms (cache miss)
+1121 http fetch GET 200 https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.25.8.tgz 30553ms (cache miss)
+1122 http fetch GET 200 https://registry.npmjs.org/@img/sharp-win32-x64/-/sharp-win32-x64-0.34.5.tgz 34060ms (cache miss)
+1123 http fetch GET 200 https://registry.npmjs.org/@astrojs/compiler/-/compiler-2.13.0.tgz 43660ms (cache miss)
+1124 http fetch GET 200 https://registry.npmjs.org/@tailwindcss/oxide-win32-x64-msvc/-/oxide-win32-x64-msvc-4.1.11.tgz 46848ms (cache miss)
+1125 info run sharp@0.34.5 install node_modules/sharp node install/check.js || npm run build
+1126 info run sharp@0.34.5 install { code: 0, signal: null }
+1127 info run @tailwindcss/oxide@4.1.11 postinstall node_modules/@tailwindcss/oxide node ./scripts/install.js
+1128 info run esbuild@0.25.8 postinstall node_modules/esbuild node install.js
+1129 info run esbuild@0.25.8 postinstall { code: 0, signal: null }
+1130 info run @tailwindcss/oxide@4.1.11 postinstall { code: 0, signal: null }
+1131 silly ADD node_modules/zwitch
+1132 silly ADD node_modules/zod-to-ts
+1133 silly ADD node_modules/zod-to-json-schema
+1134 silly ADD node_modules/zod
+1135 silly ADD node_modules/yoctocolors
+1136 silly ADD node_modules/yocto-spinner
+1137 silly ADD node_modules/yocto-queue
+1138 silly ADD node_modules/yargs-parser
+1139 silly ADD node_modules/yallist
+1140 silly ADD node_modules/xxhash-wasm
+1141 silly ADD node_modules/wrap-ansi
+1142 silly ADD node_modules/widest-line
+1143 silly ADD node_modules/which-pm-runs
+1144 silly ADD node_modules/web-namespaces
+1145 silly ADD node_modules/vitefu
+1146 silly ADD node_modules/vite
+1147 silly ADD node_modules/vfile-message
+1148 silly ADD node_modules/vfile-location
+1149 silly ADD node_modules/vfile
+1150 silly ADD node_modules/unstorage
+1151 silly ADD node_modules/unist-util-visit-parents
+1152 silly ADD node_modules/unist-util-visit-children
+1153 silly ADD node_modules/unist-util-visit
+1154 silly ADD node_modules/unist-util-stringify-position
+1155 silly ADD node_modules/unist-util-remove-position
+1156 silly ADD node_modules/unist-util-position
+1157 silly ADD node_modules/unist-util-modify-children
+1158 silly ADD node_modules/unist-util-is
+1159 silly ADD node_modules/unist-util-find-after
+1160 silly ADD node_modules/unifont
+1161 silly ADD node_modules/unified
+1162 silly ADD node_modules/unicode-trie
+1163 silly ADD node_modules/unicode-properties
+1164 silly ADD node_modules/undici-types
+1165 silly ADD node_modules/uncrypto
+1166 silly ADD node_modules/ultrahtml
+1167 silly ADD node_modules/ufo
+1168 silly ADD node_modules/typescript
+1169 silly ADD node_modules/type-fest
+1170 silly ADD node_modules/tslib
+1171 silly ADD node_modules/tsconfck
+1172 silly ADD node_modules/trough
+1173 silly ADD node_modules/trim-lines
+1174 silly ADD node_modules/tinyglobby
+1175 silly ADD node_modules/tinyexec
+1176 silly ADD node_modules/tiny-inflate
+1177 silly ADD node_modules/tar
+1178 silly ADD node_modules/tapable
+1179 silly ADD node_modules/tailwindcss
+1180 silly ADD node_modules/svgo
+1181 silly ADD node_modules/strip-ansi
+1182 silly ADD node_modules/stringify-entities
+1183 silly ADD node_modules/string-width
+1184 silly ADD node_modules/space-separated-tokens
+1185 silly ADD node_modules/source-map-js
+1186 silly ADD node_modules/smol-toml
+1187 silly ADD node_modules/sisteransi
+1188 silly ADD node_modules/shiki
+1189 silly ADD node_modules/sharp
+1190 silly ADD node_modules/semver
+1191 silly ADD node_modules/sax
+1192 silly ADD node_modules/rollup
+1193 silly ADD node_modules/retext-stringify
+1194 silly ADD node_modules/retext-smartypants
+1195 silly ADD node_modules/retext-latin
+1196 silly ADD node_modules/retext
+1197 silly ADD node_modules/restructure
+1198 silly ADD node_modules/remark-stringify
+1199 silly ADD node_modules/remark-smartypants
+1200 silly ADD node_modules/remark-rehype
+1201 silly ADD node_modules/remark-parse
+1202 silly ADD node_modules/remark-gfm
+1203 silly ADD node_modules/rehype-stringify
+1204 silly ADD node_modules/rehype-raw
+1205 silly ADD node_modules/rehype-parse
+1206 silly ADD node_modules/rehype
+1207 silly ADD node_modules/regex-utilities
+1208 silly ADD node_modules/regex-recursion
+1209 silly ADD node_modules/regex
+1210 silly ADD node_modules/readdirp
+1211 silly ADD node_modules/radix3
+1212 silly ADD node_modules/property-information
+1213 silly ADD node_modules/prompts
+1214 silly ADD node_modules/prompts/node_modules/kleur
+1215 silly ADD node_modules/prismjs
+1216 silly ADD node_modules/postcss
+1217 silly ADD node_modules/picomatch
+1218 silly ADD node_modules/picocolors
+1219 silly ADD node_modules/piccolore
+1220 silly ADD node_modules/parse5
+1221 silly ADD node_modules/parse-latin
+1222 silly ADD node_modules/pako
+1223 silly ADD node_modules/package-manager-detector
+1224 silly ADD node_modules/p-timeout
+1225 silly ADD node_modules/p-queue
+1226 silly ADD node_modules/p-limit
+1227 silly ADD node_modules/oniguruma-to-es
+1228 silly ADD node_modules/oniguruma-parser
+1229 silly ADD node_modules/ohash
+1230 silly ADD node_modules/ofetch
+1231 silly ADD node_modules/nth-check
+1232 silly ADD node_modules/normalize-path
+1233 silly ADD node_modules/node-mock-http
+1234 silly ADD node_modules/node-fetch-native
+1235 silly ADD node_modules/nlcst-to-string
+1236 silly ADD node_modules/neotraverse
+1237 silly ADD node_modules/nanoid
+1238 silly ADD node_modules/ms
+1239 silly ADD node_modules/mrmime
+1240 silly ADD node_modules/mkdirp
+1241 silly ADD node_modules/minizlib
+1242 silly ADD node_modules/minipass
+1243 silly ADD node_modules/micromark-util-types
+1244 silly ADD node_modules/micromark-util-symbol
+1245 silly ADD node_modules/micromark-util-subtokenize
+1246 silly ADD node_modules/micromark-util-sanitize-uri
+1247 silly ADD node_modules/micromark-util-resolve-all
+1248 silly ADD node_modules/micromark-util-normalize-identifier
+1249 silly ADD node_modules/micromark-util-html-tag-name
+1250 silly ADD node_modules/micromark-util-encode
+1251 silly ADD node_modules/micromark-util-decode-string
+1252 silly ADD node_modules/micromark-util-decode-numeric-character-reference
+1253 silly ADD node_modules/micromark-util-combine-extensions
+1254 silly ADD node_modules/micromark-util-classify-character
+1255 silly ADD node_modules/micromark-util-chunked
+1256 silly ADD node_modules/micromark-util-character
+1257 silly ADD node_modules/micromark-factory-whitespace
+1258 silly ADD node_modules/micromark-factory-title
+1259 silly ADD node_modules/micromark-factory-space
+1260 silly ADD node_modules/micromark-factory-label
+1261 silly ADD node_modules/micromark-factory-destination
+1262 silly ADD node_modules/micromark-extension-gfm-task-list-item
+1263 silly ADD node_modules/micromark-extension-gfm-tagfilter
+1264 silly ADD node_modules/micromark-extension-gfm-table
+1265 silly ADD node_modules/micromark-extension-gfm-strikethrough
+1266 silly ADD node_modules/micromark-extension-gfm-footnote
+1267 silly ADD node_modules/micromark-extension-gfm-autolink-literal
+1268 silly ADD node_modules/micromark-extension-gfm
+1269 silly ADD node_modules/micromark-core-commonmark
+1270 silly ADD node_modules/micromark
+1271 silly ADD node_modules/mdn-data
+1272 silly ADD node_modules/mdast-util-to-string
+1273 silly ADD node_modules/mdast-util-to-markdown
+1274 silly ADD node_modules/mdast-util-to-hast
+1275 silly ADD node_modules/mdast-util-phrasing
+1276 silly ADD node_modules/mdast-util-gfm-task-list-item
+1277 silly ADD node_modules/mdast-util-gfm-table
+1278 silly ADD node_modules/mdast-util-gfm-strikethrough
+1279 silly ADD node_modules/mdast-util-gfm-footnote
+1280 silly ADD node_modules/mdast-util-gfm-autolink-literal
+1281 silly ADD node_modules/mdast-util-gfm
+1282 silly ADD node_modules/mdast-util-from-markdown
+1283 silly ADD node_modules/mdast-util-find-and-replace
+1284 silly ADD node_modules/mdast-util-definitions
+1285 silly ADD node_modules/markdown-table
+1286 silly ADD node_modules/magicast
+1287 silly ADD node_modules/magic-string
+1288 silly ADD node_modules/lru-cache
+1289 silly ADD node_modules/longest-streak
+1290 silly ADD node_modules/lightningcss-win32-x64-msvc
+1291 silly ADD
+1292 silly ADD
+1293 silly ADD
+1294 silly ADD
+1295 silly ADD
+1296 silly ADD
+1297 silly ADD
+1298 silly ADD
+1299 silly ADD
+1300 silly ADD node_modules/lightningcss
+1301 silly ADD node_modules/js-yaml
+1302 silly ADD node_modules/jiti
+1303 silly ADD node_modules/is-wsl
+1304 silly ADD node_modules/is-plain-obj
+1305 silly ADD node_modules/is-inside-container
+1306 silly ADD node_modules/is-fullwidth-code-point
+1307 silly ADD node_modules/is-docker
+1308 silly ADD node_modules/iron-webcrypto
+1309 silly ADD node_modules/import-meta-resolve
+1310 silly ADD node_modules/http-cache-semantics
+1311 silly ADD node_modules/html-void-elements
+1312 silly ADD node_modules/html-escaper
+1313 silly ADD node_modules/hastscript
+1314 silly ADD node_modules/hast-util-whitespace
+1315 silly ADD node_modules/hast-util-to-text
+1316 silly ADD node_modules/hast-util-to-parse5
+1317 silly ADD node_modules/hast-util-to-html
+1318 silly ADD node_modules/hast-util-raw
+1319 silly ADD node_modules/hast-util-parse-selector
+1320 silly ADD node_modules/hast-util-is-element
+1321 silly ADD node_modules/hast-util-from-parse5
+1322 silly ADD node_modules/hast-util-from-html
+1323 silly ADD node_modules/h3
+1324 silly ADD node_modules/graceful-fs
+1325 silly ADD node_modules/github-slugger
+1326 silly ADD node_modules/get-east-asian-width
+1327 silly ADD
+1328 silly ADD node_modules/fontkit
+1329 silly ADD node_modules/fontace
+1330 silly ADD node_modules/flattie
+1331 silly ADD node_modules/fdir
+1332 silly ADD node_modules/fast-deep-equal
+1333 silly ADD node_modules/extend
+1334 silly ADD node_modules/eventemitter3
+1335 silly ADD node_modules/estree-walker
+1336 silly ADD node_modules/escape-string-regexp
+1337 silly ADD node_modules/esbuild
+1338 silly ADD node_modules/es-module-lexer
+1339 silly ADD node_modules/entities
+1340 silly ADD node_modules/enhanced-resolve
+1341 silly ADD node_modules/emoji-regex
+1342 silly ADD node_modules/dset
+1343 silly ADD node_modules/domutils
+1344 silly ADD node_modules/domhandler
+1345 silly ADD node_modules/domelementtype
+1346 silly ADD node_modules/dom-serializer
+1347 silly ADD node_modules/dom-serializer/node_modules/entities
+1348 silly ADD node_modules/dlv
+1349 silly ADD node_modules/diff
+1350 silly ADD node_modules/dfa
+1351 silly ADD node_modules/devlop
+1352 silly ADD node_modules/devalue
+1353 silly ADD node_modules/deterministic-object-hash
+1354 silly ADD node_modules/detect-libc
+1355 silly ADD node_modules/destr
+1356 silly ADD node_modules/dequal
+1357 silly ADD node_modules/defu
+1358 silly ADD node_modules/decode-named-character-reference
+1359 silly ADD node_modules/debug
+1360 silly ADD node_modules/csso
+1361 silly ADD node_modules/csso/node_modules/mdn-data
+1362 silly ADD node_modules/csso/node_modules/css-tree
+1363 silly ADD node_modules/cssesc
+1364 silly ADD node_modules/css-what
+1365 silly ADD node_modules/css-tree
+1366 silly ADD node_modules/css-select
+1367 silly ADD node_modules/crossws
+1368 silly ADD node_modules/cookie-es
+1369 silly ADD node_modules/cookie
+1370 silly ADD node_modules/common-ancestor-path
+1371 silly ADD node_modules/commander
+1372 silly ADD node_modules/comma-separated-tokens
+1373 silly ADD node_modules/clsx
+1374 silly ADD node_modules/clone
+1375 silly ADD node_modules/cli-boxes
+1376 silly ADD node_modules/ci-info
+1377 silly ADD node_modules/chownr
+1378 silly ADD node_modules/chokidar
+1379 silly ADD node_modules/character-entities-legacy
+1380 silly ADD node_modules/character-entities-html4
+1381 silly ADD node_modules/character-entities
+1382 silly ADD node_modules/chalk
+1383 silly ADD node_modules/ccount
+1384 silly ADD node_modules/camelcase
+1385 silly ADD node_modules/brotli
+1386 silly ADD node_modules/boxen
+1387 silly ADD node_modules/boolbase
+1388 silly ADD node_modules/base64-js
+1389 silly ADD node_modules/base-64
+1390 silly ADD node_modules/bail
+1391 silly ADD node_modules/axobject-query
+1392 silly ADD node_modules/astro
+1393 silly ADD node_modules/array-iterate
+1394 silly ADD node_modules/aria-query
+1395 silly ADD node_modules/argparse
+1396 silly ADD node_modules/anymatch
+1397 silly ADD node_modules/anymatch/node_modules/picomatch
+1398 silly ADD node_modules/ansi-styles
+1399 silly ADD node_modules/ansi-regex
+1400 silly ADD node_modules/ansi-align
+1401 silly ADD node_modules/ansi-align/node_modules/strip-ansi
+1402 silly ADD node_modules/ansi-align/node_modules/string-width
+1403 silly ADD node_modules/ansi-align/node_modules/emoji-regex
+1404 silly ADD node_modules/ansi-align/node_modules/ansi-regex
+1405 silly ADD node_modules/acorn
+1406 silly ADD node_modules/@ungap/structured-clone
+1407 silly ADD node_modules/@types/unist
+1408 silly ADD node_modules/@types/node
+1409 silly ADD node_modules/@types/nlcst
+1410 silly ADD node_modules/@types/ms
+1411 silly ADD node_modules/@types/mdast
+1412 silly ADD node_modules/@types/hast
+1413 silly ADD node_modules/@types/fontkit
+1414 silly ADD node_modules/@types/estree
+1415 silly ADD node_modules/@types/debug
+1416 silly ADD node_modules/@tailwindcss/vite
+1417 silly ADD node_modules/@tailwindcss/oxide-win32-x64-msvc
+1418 silly ADD
+1419 silly ADD
+1420 silly ADD
+1421 silly ADD
+1422 silly ADD
+1423 silly ADD
+1424 silly ADD
+1425 silly ADD
+1426 silly ADD
+1427 silly ADD
+1428 silly ADD
+1429 silly ADD node_modules/@tailwindcss/oxide
+1430 silly ADD node_modules/@tailwindcss/node
+1431 silly ADD node_modules/@swc/helpers
+1432 silly ADD node_modules/@shikijs/vscode-textmate
+1433 silly ADD node_modules/@shikijs/types
+1434 silly ADD node_modules/@shikijs/themes
+1435 silly ADD node_modules/@shikijs/langs
+1436 silly ADD node_modules/@shikijs/engine-oniguruma
+1437 silly ADD node_modules/@shikijs/engine-javascript
+1438 silly ADD node_modules/@shikijs/core
+1439 silly ADD node_modules/@rollup/rollup-win32-x64-msvc
+1440 silly ADD
+1441 silly ADD
+1442 silly ADD
+1443 silly ADD
+1444 silly ADD
+1445 silly ADD
+1446 silly ADD
+1447 silly ADD
+1448 silly ADD
+1449 silly ADD
+1450 silly ADD
+1451 silly ADD
+1452 silly ADD
+1453 silly ADD
+1454 silly ADD
+1455 silly ADD
+1456 silly ADD
+1457 silly ADD
+1458 silly ADD
+1459 silly ADD node_modules/@rollup/pluginutils
+1460 silly ADD node_modules/@rollup/pluginutils/node_modules/estree-walker
+1461 silly ADD node_modules/@oslojs/encoding
+1462 silly ADD node_modules/@jridgewell/trace-mapping
+1463 silly ADD node_modules/@jridgewell/sourcemap-codec
+1464 silly ADD node_modules/@jridgewell/resolve-uri
+1465 silly ADD node_modules/@jridgewell/gen-mapping
+1466 silly ADD node_modules/@isaacs/fs-minipass
+1467 silly ADD node_modules/@img/sharp-win32-x64
+1468 silly ADD
+1469 silly ADD
+1470 silly ADD
+1471 silly ADD
+1472 silly ADD
+1473 silly ADD
+1474 silly ADD
+1475 silly ADD
+1476 silly ADD
+1477 silly ADD
+1478 silly ADD
+1479 silly ADD
+1480 silly ADD
+1481 silly ADD
+1482 silly ADD
+1483 silly ADD
+1484 silly ADD
+1485 silly ADD
+1486 silly ADD
+1487 silly ADD
+1488 silly ADD
+1489 silly ADD
+1490 silly ADD
+1491 silly ADD node_modules/@img/colour
+1492 silly ADD node_modules/@esbuild/win32-x64
+1493 silly ADD
+1494 silly ADD
+1495 silly ADD
+1496 silly ADD
+1497 silly ADD
+1498 silly ADD
+1499 silly ADD
+1500 silly ADD
+1501 silly ADD
+1502 silly ADD
+1503 silly ADD
+1504 silly ADD
+1505 silly ADD
+1506 silly ADD
+1507 silly ADD
+1508 silly ADD
+1509 silly ADD
+1510 silly ADD
+1511 silly ADD
+1512 silly ADD
+1513 silly ADD
+1514 silly ADD
+1515 silly ADD
+1516 silly ADD
+1517 silly ADD
+1518 silly ADD node_modules/@emnapi/runtime
+1519 silly ADD node_modules/@capsizecss/unpack
+1520 silly ADD node_modules/@babel/types
+1521 silly ADD node_modules/@babel/parser
+1522 silly ADD node_modules/@babel/helper-validator-identifier
+1523 silly ADD node_modules/@babel/helper-string-parser
+1524 silly ADD node_modules/@astrojs/telemetry
+1525 silly ADD node_modules/@astrojs/prism
+1526 silly ADD node_modules/@astrojs/markdown-remark
+1527 silly ADD node_modules/@astrojs/internal-helpers
+1528 silly ADD node_modules/@astrojs/compiler
+1529 silly ADD node_modules/@ampproject/remapping
+1530 verbose cwd D:\portfolio\p\Oussama-Portfolio
+1531 verbose os Windows_NT 10.0.26200
+1532 verbose node v22.22.2
+1533 verbose npm  v10.9.7
+1534 notice
+1534 notice New major version of npm available! 10.9.7 -> 12.2.3
+1534 notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+1534 notice To update run: npm install -g npm@12.2.3
+1534 notice  { force: true, [Symbol(proc-log.meta)]: true }
+1535 verbose exit 0
+1536 info ok
