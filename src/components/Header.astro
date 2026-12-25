@@ -1,6 +1,13 @@
 ---
 import { siteConfig } from "../config";
 import ThemeToggle from "./ThemeToggle.astro";
+import { getMessages, type Locale } from "../i18n";
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = getMessages(locale);
+const languageHref = locale === "fr" ? "/" : "/fr/";
+const languageLabel = locale === "fr" ? "EN" : "FR";
 
 const hasProjects = siteConfig.projects && siteConfig.projects.length > 0;
 const hasExperience = siteConfig.experience && siteConfig.experience.length > 0;
@@ -26,6 +33,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
 
     <!-- Right side: Theme Toggle + Menu button -->
     <div class="flex items-center gap-4">
+      <a href={languageHref} lang={locale === "fr" ? "en" : "fr"} aria-label={locale === "fr" ? "Switch to English" : "Passer en français"} class="px-3 py-2 rounded-lg border border-gray-200 text-sm font-semibold text-gray-700 hover:text-blue-600 hover:border-blue-300 transition-colors">{languageLabel}</a>
       <!-- Theme Toggle -->
       <ThemeToggle />
 
@@ -59,7 +67,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
           class="nav-link text-gray-700 hover:text-blue-600 transition-colors font-medium block px-4 py-3 md:px-3 md:py-2 rounded-md md:rounded-lg relative"
           data-section="about"
         >
-          About
+          {t.nav.about}
           <span
             class="nav-indicator absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-600 to-blue-800 transition-all duration-300"
           ></span>
@@ -73,7 +81,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
               class="nav-link text-gray-700 hover:text-blue-600 transition-colors font-medium block px-4 py-3 md:px-3 md:py-2 rounded-md md:rounded-lg relative"
               data-section="projects"
             >
-              Projects
+              {t.nav.projects}
               <span class="nav-indicator absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-600 to-blue-800 transition-all duration-300" />
             </a>
           </li>
@@ -87,7 +95,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
               class="nav-link text-gray-700 hover:text-blue-600 transition-colors font-medium block px-4 py-3 md:px-3 md:py-2 rounded-md md:rounded-lg relative"
               data-section="experience"
             >
-              Experience
+              {t.nav.experience}
               <span class="nav-indicator absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-600 to-blue-800 transition-all duration-300" />
             </a>
           </li>
@@ -101,7 +109,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
               class="nav-link text-gray-700 hover:text-blue-600 transition-colors font-medium block px-4 py-3 md:px-3 md:py-2 rounded-md md:rounded-lg relative"
               data-section="education"
             >
-              Education
+              {t.nav.education}
               <span class="nav-indicator absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-600 to-blue-800 transition-all duration-300" />
             </a>
           </li>
@@ -113,7 +121,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
           class="nav-link text-gray-700 hover:text-blue-600 transition-colors font-medium block px-4 py-3 md:px-3 md:py-2 rounded-md md:rounded-lg relative"
           data-section="profile-details"
         >
-          More
+          {t.nav.more}
           <span class="nav-indicator absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-600 to-blue-800 transition-all duration-300" />
         </a>
       </li>
@@ -126,7 +134,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
               class="px-5 py-3 md:py-2 rounded-lg font-medium transition-all duration-300 block text-center text-white shadow-md hover:shadow-lg hover:scale-105 active:scale-95"
               style={`background: linear-gradient(135deg, ${siteConfig.accentColor}, #2563eb);`}
             >
-              Download CV
+              {t.nav.cv}
             </a>
           </li>
         )

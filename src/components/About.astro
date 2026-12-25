@@ -1,5 +1,9 @@
 ---
 import { siteConfig } from "../config";
+import { getMessages, type Locale } from "../i18n";
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = getMessages(locale);
 ---
 
 <section id="about" class="p-8 sm:p-12 md:p-16 lg:p-24">
@@ -9,7 +13,7 @@ import { siteConfig } from "../config";
         <h2
           class="text-3xl sm:text-4xl md:text-5xl xl:text-7xl font-bold text-gray-900"
         >
-          About Me
+          {t.headings.about}
         </h2>
         <div
           class="w-[75px] h-[5px] mt-2 rounded-full"
@@ -20,7 +24,7 @@ import { siteConfig } from "../config";
 
       <div class="lg:col-span-8 space-y-8">
         <p class="text-lg sm:text-xl md:text-2xl leading-relaxed text-gray-600">
-          {siteConfig.aboutMe}
+          {t.about}
         </p>
 
         

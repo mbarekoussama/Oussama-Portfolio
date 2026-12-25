@@ -1,5 +1,9 @@
 ---
 import { siteConfig } from "../config";
+import { getMessages, type Locale } from "../i18n";
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = getMessages(locale);
 
 const { technicalSkills } = siteConfig;
 
@@ -10,27 +14,27 @@ interface SkillCategory {
 
 const skillCategories: SkillCategory[] = [
   {
-    title: "Languages",
+    title: t.skillGroups.languages,
     items: technicalSkills.languages,
   },
   {
-    title: "Frameworks",
+    title: t.skillGroups.frameworks,
     items: technicalSkills.frameworks,
   },
   {
-    title: "Databases",
+    title: t.skillGroups.databases,
     items: technicalSkills.databases,
   },
   {
-    title: "Cloud & DevOps",
+    title: t.skillGroups.cloudDevOps,
     items: technicalSkills.cloudDevOps,
   },
   {
-    title: "AI & ML",
+    title: t.skillGroups.aiML,
     items: technicalSkills.aiML,
   },
   {
-    title: "Tools",
+    title: t.skillGroups.tools,
     items: technicalSkills.tools,
   },
 ];
@@ -41,7 +45,7 @@ const skillCategories: SkillCategory[] = [
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start">
       <div class="lg:col-span-4">
         <h2 class="text-3xl sm:text-4xl md:text-5xl xl:text-7xl font-bold text-gray-1000">
-          Technical Skills
+          {t.headings.skills}
         </h2>
         <div
           class="w-[75px] h-[5px] mt-2 rounded-full"

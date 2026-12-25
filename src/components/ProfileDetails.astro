@@ -1,10 +1,14 @@
 ---
 import { siteConfig } from "../config";
+import { getMessages, type Locale } from "../i18n";
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = getMessages(locale);
 
 const detailGroups = [
-  { title: "Certifications", items: siteConfig.certifications },
-  { title: "Clubs & Associations", items: siteConfig.clubs },
-  { title: "Languages", items: siteConfig.languages },
+  { title: t.headings.certifications, items: t.certifications },
+  { title: t.headings.clubs, items: t.clubs },
+  { title: t.headings.languages, items: t.languages },
 ];
 ---
 
@@ -12,7 +16,7 @@ const detailGroups = [
   <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start">
     <div class="lg:col-span-4">
       <h2 class="text-3xl sm:text-4xl md:text-5xl xl:text-7xl font-bold text-gray-900">
-        More About Me
+        {t.headings.more}
       </h2>
       <div
         class="w-[75px] h-[5px] mt-2 rounded-full"

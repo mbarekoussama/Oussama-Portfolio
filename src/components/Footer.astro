@@ -1,5 +1,10 @@
 ---
 import { siteConfig } from "../config";
+import { getMessages, type Locale } from "../i18n";
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = getMessages(locale);
 
 const hasProjects = siteConfig.projects && siteConfig.projects.length > 0;
 const hasExperience = siteConfig.experience && siteConfig.experience.length > 0;
@@ -11,11 +16,12 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
     <!-- Section Professional Contact -->
     <div class="mb-12 pb-12 border-b border-gray-200">
       <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">
-        Contact Mee
+        {t.contact.title}
       </h2>
       <div class="max-w-2xl mx-auto">
         <form
           id="contact-form"
+          data-network-error={locale === "fr" ? "Erreur réseau. Veuillez réessayer." : "Network error. Please try again."}
           class="space-y-6 bg-white p-8 rounded-lg shadow-md border border-gray-200"
         >
           <!-- Nom -->
@@ -24,7 +30,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
               for="name"
               class="block text-sm font-medium text-gray-700 mb-2"
             >
-              Your Name
+              {t.contact.name}
             </label>
             <input
               type="text"
@@ -43,7 +49,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
               for="email"
               class="block text-sm font-medium text-gray-700 mb-2"
             >
-              Your Email
+              {t.contact.email}
             </label>
             <input
               type="email"
@@ -62,7 +68,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
               for="subject"
               class="block text-sm font-medium text-gray-700 mb-2"
             >
-              Subject
+              {t.contact.subject}
             </label>
             <input
               type="text"
@@ -71,7 +77,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
               required
               class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:outline-none transition-all"
               style={`--focus-color: ${siteConfig.accentColor}`}
-              placeholder="Message subject"
+              placeholder={t.contact.subject}
             />
           </div>
 
@@ -81,7 +87,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
               for="message"
               class="block text-sm font-medium text-gray-700 mb-2"
             >
-              Message
+              {t.contact.message}
             </label>
             <textarea
               id="message"
@@ -90,7 +96,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
               rows="5"
               class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:outline-none transition-all resize-none"
               style={`--focus-color: ${siteConfig.accentColor}`}
-              placeholder="Your message here..."></textarea>
+              placeholder={t.contact.placeholderMessage}></textarea>
           </div>
 
           <!-- Submit Button -->
@@ -100,7 +106,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
             class="w-full py-3 rounded-lg font-medium text-white transition-all duration-300 hover:shadow-lg active:scale-95 disabled:opacity-70"
             style={`background: linear-gradient(135deg, ${siteConfig.accentColor}, #2563eb);`}
           >
-            <span id="btn-text">Send Message</span>
+            <span id="btn-text">{t.contact.send}</span>
             <span id="btn-loader" class="hidden">
               <svg
                 class="animate-spin h-5 w-5 inline mr-2"
@@ -121,7 +127,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
                   d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
                 ></path>
               </svg>
-              Sending...
+              {t.contact.sending}
             </span>
           </button>
 
@@ -136,7 +142,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
                 d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
                 clip-rule="evenodd"></path>
             </svg>
-            <span> Message sent successfully! I will reply soon.</span>
+            <span> {t.contact.success}</span>
           </div>
 
           <!-- Error Message -->
@@ -150,7 +156,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
                 d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z"
                 clip-rule="evenodd"></path>
             </svg>
-            <span id="error-text">Error sending message. Please try again.</span
+            <span id="error-text">{t.contact.error}</span
             >
           </div>
         </form>
@@ -277,7 +283,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
           <a
             href="#about"
             class="text-sm text-gray-600 hover:text-gray-800 transition-colors"
-            >About</a
+            >{t.nav.about}</a
           >
           {
             hasProjects && (
@@ -285,7 +291,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
                 href="#projects"
                 class="text-sm text-gray-600 hover:text-gray-800 transition-colors"
               >
-                Projects
+                {t.nav.projects}
               </a>
             )
           }
@@ -295,7 +301,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
                 href="#experience"
                 class="text-sm text-gray-600 hover:text-gray-800 transition-colors"
               >
-                Experience
+                {t.nav.experience}
               </a>
             )
           }
@@ -305,14 +311,14 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
                 href="#education"
                 class="text-sm text-gray-600 hover:text-gray-800 transition-colors"
               >
-                Education
+                {t.nav.education}
               </a>
             )
           }
         </nav>
         <p class="text-sm text-gray-500">
           © {new Date().getFullYear()}
-          {siteConfig.name}. All rights reserved.
+          {siteConfig.name}. {t.contact.footer}
         </p>
       </div>
     </div>
@@ -426,7 +432,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
       // Network error
       errorMessage?.classList.remove("hidden");
       successMessage?.classList.add("hidden");
-      errorText!.textContent = "Network error. Please try again.";
+      errorText!.textContent = form.dataset.networkError || "Network error. Please try again.";
       console.error("Error:", error);
 
       // Reset button

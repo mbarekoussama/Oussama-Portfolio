@@ -1,9 +1,9 @@
 export const siteConfig = {
-  name: "MBAREK OUSSAMA",
-  title: "Junior Full Stack Developer | Mobile, Web & Data Science",
-  tagline: "Junior Full Stack Developer | Mobile, Web & Data Science",
+  name: "OUSSAMA MBAREK",
+  title: "Full Stack Developer | Master's Student in Data Science",
+  tagline: "Full Stack Developer | Master's Student in Data Science",
   description:
-    "Portfolio of Mbarek Oussama, a junior full stack developer and first-year Data Science Master's student at the Faculty of Sciences of Monastir.",
+    "Portfolio of Oussama Mbarek, a full stack developer and first-year Data Science Master's student at the Faculty of Sciences of Monastir.",
   accentColor: "#1d4ed8",
   profileImage: "/profile.png",
   cvUrl: "/mbarek_oussama.pdf",
@@ -14,11 +14,11 @@ export const siteConfig = {
     github: "https://github.com/mbarekoussama",
   },
   aboutMe:
-    "Graduate in Software Engineering and Information Systems, currently in the first year of a Data Science Master's program at the Faculty of Sciences of Monastir. I am looking for a web, mobile, or full stack developer role. During my final-year internship at Smart IT, I designed and delivered QualiFlow, a document management and quality management platform aligned with ISO 21001. I bring a results-focused approach, strong programming skills, and a commitment to continuous learning.",
+    "Full Stack Developer with a Bachelor's degree in Software Engineering and Information Systems, currently in the first year of a Master's in Data Science at the Faculty of Sciences of Monastir. During my final-year internship at Smart IT, I designed and developed QualiFlow, a web and mobile document management platform compliant with ISO 21001, using Angular and ASP.NET Core. Interested in Machine Learning and Deep Learning, I am open to opportunities in web, mobile and full-stack development.",
   technicalSkills: {
     languages: ["Python", "Java", "C#", "JavaScript", "TypeScript", "C++", "XML", "Dart"],
     frameworks: [
-      "ASP.NET Core",
+      ".NET / ASP.NET Core",
       "Spring Boot",
       "React",
       "Next.js",
@@ -31,7 +31,7 @@ export const siteConfig = {
     databases: ["MySQL", "PostgreSQL", "MongoDB", "Redis", "Neo4j", "Cassandra"],
     cloudDevOps: ["AWS", "GitHub", "Docker", "Nginx", "Kubernetes", "RabbitMQ"],
     aiML: ["Machine Learning", "Deep Learning"],
-    tools: ["VS Code", "IntelliJ IDEA", "Android Studio", "Eclipse"],
+    tools: ["VS Code", "Android Studio"],
   },
   skills: [
     "Python",
@@ -48,9 +48,9 @@ export const siteConfig = {
   ],
   projects: [
     {
-      name: "QualiFlow - Document Management & ISO 21001 Quality Management",
+      name: "QualiFlow - Document and Quality Management System (ISO 21001)",
       description:
-        "Final-year internship project at Smart IT: a web and mobile electronic document management platform for educational organizations, structured around eight functional modules and aligned with ISO 21001. Includes JWT authentication, asynchronous messaging with RabbitMQ, an AI assistant for querying documents, and containerized deployment with Docker and Nginx on a Linux VPS. A comparative study covered Qualios, Qualipro, and MasterControl.",
+        "Final-year project at Smart IT: a web and mobile document management platform for educational organizations, structured into eight functional modules. Includes JWT authentication, asynchronous messaging with RabbitMQ, an AI assistant powered by the Grok API, and Docker/Nginx deployment on a Linux VPS. The project also included a benchmark of Qualios, Qualipro and MasterControl.",
       link: "https://github.com/mbarekoussama/qualiflow-ged-iso21001",
       skills: [
         "Angular 17",
@@ -63,13 +63,6 @@ export const siteConfig = {
         "Docker",
         "Nginx",
       ],
-    },
-    {
-      name: "Edu Code - E-Learning Platform",
-      description:
-        "Interactive online learning platform featuring courses, quizzes, certificates, and hands-on projects.",
-      link: "https://edu-code-rho.vercel.app/",
-      skills: ["PHP", "HTML", "CSS", "JavaScript", "Python"],
     },
     {
       name: "Emploi-FSM - Timetable Management",
@@ -86,6 +79,13 @@ export const siteConfig = {
       skills: ["Flutter", "Django", "REST API"],
     },
     {
+      name: "Edu Code - E-learning Platform",
+      description:
+        "Interactive platform with courses, quizzes, certificates, and hands-on projects.",
+      link: "https://edu-code-rho.vercel.app/",
+      skills: ["PHP", "HTML", "CSS", "JavaScript", "Python"],
+    },
+    {
       name: "Personal Portfolio",
       description:
         "Personal website presenting professional background, skills, and projects.",
@@ -98,11 +98,7 @@ export const siteConfig = {
       company: "Smart Information Trade (Smart IT), Monastir",
       title: "Final-Year Project Intern",
       dateRange: "2026",
-      bullets: [
-        "Designed and developed QualiFlow, a web and mobile document management and quality management platform aligned with ISO 21001.",
-        "Built the platform for educational organizations, with eight functional modules.",
-        "Implemented asynchronous messaging, an AI document assistant, and containerized deployment on a Linux VPS.",
-      ],
+      bullets: ["Designed and developed QualiFlow, a web and mobile electronic document and quality management platform aligned with ISO 21001."],
     },
     {
       company: "Freelance",
@@ -119,14 +115,14 @@ export const siteConfig = {
     {
       school: "Faculty of Sciences of Monastir",
       degree: "Master's in Data Science - First Year",
-      dateRange: "2026-2027 · In progress",
-      achievements: ["Currently pursuing a Master's degree in Data Science."],
+      dateRange: "2026 - Present",
+      achievements: [],
     },
     {
       school: "Faculty of Sciences of Monastir",
       degree: "Bachelor's in Software Engineering and Information Systems",
       dateRange: "2023-2026",
-      achievements: ["Graduated in Software Engineering and Information Systems."],
+      achievements: [],
     },
     {
       school: "Ali Bourguiba High School, Kalaa Kebira",
@@ -149,9 +145,9 @@ export const siteConfig = {
     "LFS184: Introduction to JavaScript Security - The Linux Foundation, November 2025",
   ],
   clubs: [
-    "IEEE CSchapter.FSM (2023-2026)",
-    "ING.ENIM Robotics Club (2024-2026)",
-    "FSM RoboTech Club (2023-2026)",
+    "IEEE Computer Society Club, FSM (2023-2026)",
+    "FSM RoboTech Club (2023-2024)",
+    "ING ENIM Robotics Club (2024-2026)",
   ],
   languages: [
     "Arabic - Native",
